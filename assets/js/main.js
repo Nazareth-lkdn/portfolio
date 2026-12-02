@@ -30,12 +30,44 @@ themeBtn.addEventListener('click', () => {
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
-// Formulaire : ouvre le logiciel de messagerie du visiteur (site statique, pas de serveur)
-document.getElementById('form').addEventListener('submit', (e) => {
+// Formulaire : envoi direct par email via FormSubmit (site statique, pas de serveur)
+const form = document.getElementById('form');
+const formStatus = form.querySelector('.form-status');
+const say = (fr, en, ok) => {
+  formStatus.hidden = false;
+  formStatus.className = 'form-status ' + (ok ? 'ok' : 'err');
+  formStatus.textContent = document.documentElement.lang === 'en' ? en : fr;
+};
+form.addEventListener('submit', async (e) => {
   e.preventDefault();
-  const f = new FormData(e.target);
-  const body = `${f.get('message')}\n\n— ${f.get('name')} (${f.get('email')})`;
-  location.href = `mailto:midznazareth@gmail.com?subject=${encodeURIComponent(f.get('subject') || 'Contact portfolio')}&body=${encodeURIComponent(body)}`;
+  const f = new FormData(form);
+  if (f.get('_honey')) return; // robot
+  const btn = form.querySelector('button[type=submit]');
+  btn.disabled = true;
+  say('Envoi en cours…', 'Sending…', true);
+  try {
+    const res = await fetch('https://formsubmit.co/ajax/midznazareth@gmail.com', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify({
+        name: f.get('name'),
+        email: f.get('email'),
+        _replyto: f.get('email'),
+        _subject: 'Portfolio — ' + (f.get('subject') || 'Nouveau message'),
+        subject: f.get('subject'),
+        message: f.get('message'),
+        _template: 'table'
+      })
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok || String(data.success) !== 'true') throw new Error(data.message || res.status);
+    form.reset();
+    say('Merci, votre message a bien été envoyé. Je vous répondrai rapidement.', 'Thank you, your message has been sent. I will get back to you shortly.', true);
+  } catch (err) {
+    say('L\'envoi a échoué. Écrivez-moi directement à midznazareth@gmail.com.', 'Sending failed. Please email me directly at midznazareth@gmail.com.', false);
+  } finally {
+    btn.disabled = false;
+  }
 });
 
 // Galerie des projets CAO (visionneuse plein écran)
