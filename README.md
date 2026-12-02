@@ -10,7 +10,7 @@ Il est publié avec **GitHub Pages**, sans serveur ni base de données : les vis
 ├── index.html               # Page unique du site
 ├── assets/
 │   ├── css/style.css        # Styles (thème clair / sombre, responsive)
-│   └── js/main.js           # Langue, thème, animations, galerie, formulaire mailto
+│   └── js/main.js           # Langue, thème, animations, galerie, vidéos, formulaire (FormSubmit)
 ├── CNAME                    # Domaine personnalisé : nazareth.midz.fr
 ├── docs/
 │   ├── cv-nazareth-midzrato.pdf       # CV (FR)
@@ -20,7 +20,7 @@ Il est publié avec **GitHub Pages**, sans serveur ni base de données : les vis
     └── NN-nom-du-projet/
         ├── images/          # Rendus (.jpg, max 1600 px)
         ├── docs/            # Plans et vues (.pdf)
-        └── videos/          # Animations / simulations
+        └── videos/          # Animations / simulations (.mp4 lues sur le site)
 ```
 
 ## Conventions

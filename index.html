@@ -9,8 +9,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=4">
-<script src="assets/js/main.js?v=4" defer></script>
+<link rel="stylesheet" href="assets/css/style.css?v=5">
+<script src="assets/js/main.js?v=5" defer></script>
 </head>
 <body>
 
@@ -280,8 +280,8 @@
     <h2 class="reveal"><span lang="fr">Projets <em>CAO</em></span><span lang="en">CAD <em>projects</em></span></h2>
     <div class="gallery">
 
-      <article class="work reveal">
-        <div class="cover placeholder"><span>01</span></div>
+      <article class="work reveal" data-gallery="projects/01-industrial-workshop-overhead-cranes/videos/simulation.mp4 projects/01-industrial-workshop-overhead-cranes/videos/assembly-animation.mp4 projects/01-industrial-workshop-overhead-cranes/images/3d-layout.jpg projects/01-industrial-workshop-overhead-cranes/images/assembly-drawing.jpg">
+        <button class="cover" type="button" aria-label="Voir la simulation et les vues"><video src="projects/01-industrial-workshop-overhead-cranes/videos/simulation.mp4" poster="projects/01-industrial-workshop-overhead-cranes/images/3d-layout.jpg" autoplay muted loop playsinline preload="metadata"></video><img src="projects/01-industrial-workshop-overhead-cranes/images/3d-layout.jpg" alt="Ponts roulants d'atelier — vue 3D" hidden><span class="play">▶</span><span class="count">4</span></button>
         <div class="work-body">
           <h3 lang="fr">Ponts roulants d'atelier industriel</h3><h3 lang="en">Industrial workshop overhead cranes</h3>
           <p lang="fr">Implantation 3D, plan d'ensemble, animation d'assemblage et simulation.</p>
@@ -289,14 +289,14 @@
           <div class="work-links">
             <a href="projects/01-industrial-workshop-overhead-cranes/docs/3d-layout.pdf" target="_blank" rel="noopener"><span lang="fr">Implantation 3D</span><span lang="en">3D layout</span> (PDF)</a>
             <a href="projects/01-industrial-workshop-overhead-cranes/docs/assembly-drawing.pdf" target="_blank" rel="noopener"><span lang="fr">Plan d'ensemble</span><span lang="en">Assembly drawing</span> (PDF)</a>
-            <a href="projects/01-industrial-workshop-overhead-cranes/videos/assembly-animation.avi" download><span lang="fr">Animation</span><span lang="en">Animation</span> (AVI)</a>
-            <a href="projects/01-industrial-workshop-overhead-cranes/videos/simulation.avi" download>Simulation (AVI)</a>
+            <a href="projects/01-industrial-workshop-overhead-cranes/videos/simulation.mp4" data-open="0">▶ Simulation</a>
+            <a href="projects/01-industrial-workshop-overhead-cranes/videos/assembly-animation.mp4" data-open="1">▶ <span lang="fr">Animation d'assemblage</span><span lang="en">Assembly animation</span></a>
           </div>
         </div>
       </article>
 
-      <article class="work reveal">
-        <div class="cover placeholder"><span>02</span></div>
+      <article class="work reveal" data-gallery="projects/02-mobile-lifting-device/images/view-01.jpg projects/02-mobile-lifting-device/images/view-02.jpg projects/02-mobile-lifting-device/images/view-03.jpg projects/02-mobile-lifting-device/images/view-04.jpg projects/02-mobile-lifting-device/images/view-05.jpg projects/02-mobile-lifting-device/images/view-06.jpg projects/02-mobile-lifting-device/images/view-07.jpg projects/02-mobile-lifting-device/images/view-08.jpg">
+        <button class="cover" type="button"><img src="projects/02-mobile-lifting-device/images/view-01.jpg" alt="Dispositif de levage mobile — vue 3D" loading="lazy"><span class="count">8</span></button>
         <div class="work-body">
           <h3 lang="fr">Dispositif de levage mobile</h3><h3 lang="en">Mobile lifting device</h3>
           <p lang="fr">Vues 3D du dispositif.</p>
@@ -369,6 +369,7 @@
   <button class="lb-close" type="button" aria-label="Fermer">✕</button>
   <button class="lb-prev" type="button" aria-label="Précédent">‹</button>
   <img alt="">
+  <video controls playsinline preload="none" hidden></video>
   <button class="lb-next" type="button" aria-label="Suivant">›</button>
   <span class="lb-count"></span>
 </dialog>

@@ -81,19 +81,29 @@ form.addEventListener('submit', async (e) => {
 // Galerie des projets CAO (visionneuse plein écran)
 const lb = document.getElementById('lightbox');
 if (lb && lb.showModal) {
-  const lbImg = lb.querySelector('img'), lbCount = lb.querySelector('.lb-count');
+  const lbImg = lb.querySelector('img'), lbVid = lb.querySelector('video'), lbCount = lb.querySelector('.lb-count');
   let pics = [], idx = 0, alt = '';
   const show = (i) => {
     idx = (i + pics.length) % pics.length;
-    lbImg.src = pics[idx]; lbImg.alt = alt;
+    const isVid = /\.mp4$/i.test(pics[idx]);
+    lbVid.pause();
+    lbImg.hidden = isVid; lbVid.hidden = !isVid;
+    if (isVid) { lbVid.src = pics[idx]; lbVid.play().catch(() => {}); }
+    else { lbVid.removeAttribute('src'); lbImg.src = pics[idx]; lbImg.alt = alt; }
     lbCount.textContent = pics.length > 1 ? `${idx + 1} / ${pics.length}` : '';
     lb.querySelector('.lb-prev').hidden = lb.querySelector('.lb-next').hidden = pics.length < 2;
   };
-  document.querySelectorAll('.work[data-gallery] .cover').forEach(btn => btn.addEventListener('click', () => {
-    pics = btn.closest('.work').dataset.gallery.trim().split(/\s+/);
-    alt = btn.querySelector('img').alt;
-    show(0); lb.showModal();
+  const open = (work, start) => {
+    pics = work.dataset.gallery.trim().split(/\s+/);
+    alt = work.querySelector('.cover img').alt;
+    show(start); lb.showModal();
+  };
+  document.querySelectorAll('.work[data-gallery] .cover').forEach(btn => btn.addEventListener('click', () => open(btn.closest('.work'), 0)));
+  // Liens « ▶ Simulation » : ouvrent directement la vidéo dans la visionneuse
+  document.querySelectorAll('.work[data-gallery] a[data-open]').forEach(a => a.addEventListener('click', (e) => {
+    e.preventDefault(); open(a.closest('.work'), +a.dataset.open);
   }));
+  lb.addEventListener('close', () => lbVid.pause());
   lb.querySelector('.lb-prev').addEventListener('click', () => show(idx - 1));
   lb.querySelector('.lb-next').addEventListener('click', () => show(idx + 1));
   lb.querySelector('.lb-close').addEventListener('click', () => lb.close());
