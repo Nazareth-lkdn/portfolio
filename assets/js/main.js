@@ -4,6 +4,11 @@ const setLang = (l) => {
   document.querySelectorAll('.lang button').forEach(b => b.classList.toggle('on', b.dataset.lang === l));
   // CV en français, Resume en anglais
   document.querySelectorAll('a[data-cv]').forEach(a => a.href = l === 'en' ? 'docs/resume-nazareth-midzrato.pdf' : 'docs/cv-nazareth-midzrato.pdf');
+  // Documents disponibles en deux langues
+  document.querySelectorAll('a[data-href-en]').forEach(a => {
+    if (!a.dataset.hrefFr) a.dataset.hrefFr = a.getAttribute('href');
+    a.href = l === 'en' ? a.dataset.hrefEn : a.dataset.hrefFr;
+  });
   try { localStorage.setItem('lang', l); } catch (e) {}
 };
 document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
