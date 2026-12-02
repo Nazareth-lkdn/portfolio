@@ -40,6 +40,14 @@ const say = (fr, en, ok) => {
 };
 form.addEventListener('submit', async (e) => {
   e.preventDefault();
+  // Champs manquants ou email invalide : message clair au lieu d'une bulle discrète du navigateur
+  const bad = [...form.querySelectorAll('input[name]:not(.hp), textarea')].find(el => !el.checkValidity());
+  if (bad) {
+    bad.focus();
+    say(bad.type === 'email' && bad.value ? 'Adresse email invalide.' : 'Merci de remplir votre nom, votre email et votre message.',
+        bad.type === 'email' && bad.value ? 'Invalid email address.' : 'Please fill in your name, email and message.', false);
+    return;
+  }
   const f = new FormData(form);
   if (f.get('_honey')) return; // robot
   const btn = form.querySelector('button[type=submit]');
