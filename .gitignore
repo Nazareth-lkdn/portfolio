@@ -1,0 +1,23 @@
+# Archives et fichiers sources (non publiés)
+_archive/
+*.zip
+*.docx
+
+# Secrets et variables d'environnement
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Systèmes et éditeurs
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Dépendances / builds éventuels
+node_modules/
+dist/
