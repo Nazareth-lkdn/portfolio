@@ -258,3 +258,5 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
   #lightbox img, #lightbox video { max-width: calc(100vw - 24px); }
   .lb-prev, .lb-next { top: auto !important; bottom: 16px; transform: none !important; }
 }
+
+.bar .w-c2 { width: 100%; } .bar .w-c1 { width: 82%; } .bar .w-a1 { width: 22%; }
