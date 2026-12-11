@@ -90,7 +90,7 @@
       "label": "Contact",
       "h2": "Vous avez un produit à développer, une ligne à améliorer ou un dossier de conformité à monter ?",
       "go": "Écrire un message", "goUrl": "/contact/",
-      "dl": [["Email", "email"], ["LinkedIn", "linkedin"], ["CV", "cv"], ["Zone", "France · Luxembourg · Belgique · Allemagne · Suisse · Canada"]],
+      "dl": [["Email", "email"], ["LinkedIn", "linkedin"], ["Bureau d'études", "midz"], ["CV", "cv"], ["Zone", "France · Luxembourg · Belgique · Allemagne · Suisse · Canada"]],
       "cvText": "Télécharger (PDF)"
     }
   },
@@ -185,7 +185,7 @@
       "label": "Contact",
       "h2": "Do you have a product to develop, a line to improve or a compliance file to prepare?",
       "go": "Send a message", "goUrl": "/en/contact/",
-      "dl": [["Email", "email"], ["LinkedIn", "linkedin"], ["Resume", "cv"], ["Area", "France · Luxembourg · Belgium · Germany · Switzerland · Canada"]],
+      "dl": [["Email", "email"], ["LinkedIn", "linkedin"], ["Design office", "midz"], ["Resume", "cv"], ["Area", "France · Luxembourg · Belgium · Germany · Switzerland · Canada"]],
       "cvText": "Download (PDF)"
     }
   }

@@ -81,6 +81,7 @@ layout: layouts/base.njk
   <dt>{{ d[0] }}</dt><dd>
   {%- if d[1] == "email" %}<a href="mailto:{{ site.email }}">{{ site.email }}</a>
   {%- elif d[1] == "linkedin" %}<a href="{{ site.linkedin }}" rel="noopener noreferrer">Nazareth MIDZRATO</a>
+  {%- elif d[1] == "midz" %}<a href="https://www.midzengineering.com/" rel="noopener noreferrer">midzengineering.com</a>
   {%- elif d[1] == "cv" %}<a href="{{ site.cv[lang] }}">{{ h.contact.cvText }}</a>
   {%- else %}{{ d[1] }}{% endif %}</dd>
  {%- endfor %}

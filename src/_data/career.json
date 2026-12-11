@@ -1,7 +1,7 @@
 {
   "jobs": [
     {
-      "id": "midz", "logo": "assets/img/logo-midz-engineering.webp", "logoAlt": "MIDZ Engineering", "link": "https://midz.fr/",
+      "id": "midz", "logo": "assets/img/logo-midz-engineering.webp", "logoAlt": "MIDZ Engineering", "link": "https://www.midzengineering.com/",
       "fr": { "when": "Depuis mai 2026", "title": "Ingénieur consultant indépendant — Bureau d'études externalisé & métrologie", "org": "MIDZ Engineering et MIDZ Sensors, marques de MIDZ ENTREPRISES SASU · Grand Est, France",
         "items": ["Offre de conception mécanique 2D/3D : plans, vues éclatées, nomenclatures, calculs (3DEXPERIENCE, SOLIDWORKS, Fusion 360)", "Accompagnement à la conformité ATEX / IECEx / UL / FM", "Industrialisation (DFM/DFA, standardisation, AMDEC) et renfort de bureaux d'études", "Documentation technique et digitalisation produit : fiches techniques, brochures, catalogues", "Métrologie : étalonnage en laboratoire partenaire accrédité COFRAC (−40 °C à 1 100 °C) et suivi sur site", "MIDZ Sensors : distribution de capteurs de température et de niveau, conseil au choix et à l'intégration"],
         "note": "Activité lancée en mai 2026 : ces éléments décrivent l'offre, pas des références clients." },
