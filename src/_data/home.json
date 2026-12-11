@@ -1,0 +1,192 @@
+{
+  "fr": {
+    "title": "Nazareth MIDZRATO — Ingénieur mécanique, développement de produits industriels",
+    "description": "Ingénieur mécanique, 10 ans en industrie : développement produit, industrialisation, qualité et conformité ATEX/IECEx, métrologie. Ingénieur consultant indépendant — MIDZ Engineering.",
+    "kicker": "Ingénieur mécanique · consultant indépendant",
+    "h1": "Nazareth MIDZRATO",
+    "role": "Industrial Product & Engineering Manager",
+    "roleFr": "Management technique et développement de produits industriels",
+    "lead": "J'ai passé dix ans en industrie, dont plus de six chez LOREME, fabricant d'instrumentation à Metz, où je dirigeais le bureau d'études capteurs et le laboratoire. Depuis mai 2026, je propose mes services en conception, industrialisation, qualité et métrologie sous la marque MIDZ Engineering.",
+    "ctas": [
+      { "label": "Découvrir mes réalisations", "url": "/realisations/", "primary": true },
+      { "label": "Télécharger mon CV", "url": "/docs/cv-nazareth-midzrato.pdf" },
+      { "label": "Me contacter", "url": "/contact/" }
+    ],
+    "photoAlt": "Portrait de Nazareth MIDZRATO",
+    "cart": [
+      ["Localisation", "Hagondange (57)"], ["Spécialité", "Génie mécanique"],
+      ["Interventions", "Sur site · à distance"], ["Langues", "Français · anglais"]
+    ],
+    "figuresLabel": "Chiffres clés",
+    "figures": [
+      ["10 ans", "d'expérience industrielle, 2013 → 2026"],
+      ["50+", "capteurs et variantes développés (LOREME)"],
+      ["150+", "références produits gérées (LOREME)"],
+      [">10 %", "de coûts de fabrication en moins sur une famille de capteurs"],
+      ["80+", "fiches techniques et dossiers produits"],
+      ["25", "opérateurs dont j'étais le référent technique"]
+    ],
+    "cycle": {
+      "label": "Périmètre",
+      "h2": "Ce que j'ai pris en charge, étape par étape",
+      "note": "Les étapes en bleu sont détaillées dans une étude de cas.",
+      "dim": "cycle de vie complet du produit industriel",
+      "steps": [
+        ["Besoin", "Versions sur mesure pour clients industriels", false],
+        ["Conception", "Ponts roulants HEAVYMAT, missions HAYS", true],
+        ["Développement", "50+ capteurs et variantes", true],
+        ["Industrialisation", "Gammes de fabrication, flux pièce à pièce", false],
+        ["Production", "Référent technique de 25 opérateurs, ligne GRUAU", false],
+        ["Qualité", "ATEX, IECEx, CE, ISO 9001, audits", true],
+        ["Essais", "Laboratoire, préparation ISO/IEC 17025", false],
+        ["Documentation", "80+ fiches et dossiers produits", false]
+      ]
+    },
+    "cases": {
+      "label": "Réalisations",
+      "h2": "Quelques projets",
+      "all": "Voir toutes les réalisations",
+      "allUrl": "/realisations/",
+      "read": "Lire l'étude de cas",
+      "feat": {
+        "tag": "Projet de fin d'études · HEAVYMAT, 2017",
+        "call": "FIG. 01 — Plan d'ensemble · HEAVYMAT 2017",
+        "img": "projects/01-industrial-workshop-overhead-cranes/images/assembly-drawing.jpg",
+        "alt": "Plan d'ensemble des ponts roulants d'un atelier industriel",
+        "h3": "Conception des ponts roulants d'un atelier industriel",
+        "p": "Implantation de l'atelier, pont bipoutre, pont monopoutre, palan et crochet : conception complète, des calculs aux plans et à la simulation.",
+        "dl": [["Rôle", "Conception complète"], ["Outils", "SOLIDWORKS, Fusion 360"], ["Nature", "Projet de fin d'études"]],
+        "url": "/realisations/ponts-roulants-atelier/"
+      },
+      "items": [
+        { "ref": "LOREME", "ph": "Visuel LOREME à venir", "h3": "Gamme de capteurs de température", "p": "Thermocouples et sondes Pt100, versions sur mesure.", "res": "50+ capteurs · 150+ réf.", "url": "/realisations/gamme-capteurs-temperature/" },
+        { "ref": "LOREME", "ph": "Schéma des leviers de réduction des coûts", "h3": "Réduction des coûts de fabrication", "p": "Méthodes, prix de revient, achats et conception revus.", "res": ">10 % sur une famille", "url": "/realisations/reduction-couts-fabrication/" },
+        { "ref": "LOREME", "ph": "Schéma du processus ATEX / IECEx / CE", "h3": "Conformité ATEX, IECEx et CE", "p": "Dossiers réglementaires et audits.", "res": "ISO 9001 · ATEX · IECEx", "url": "/realisations/conformite-atex-iecex/" }
+      ]
+    },
+    "career": {
+      "label": "Parcours",
+      "h2": "Expérience et formation",
+      "jobsHead": ["Période", "Poste", "Entreprise"],
+      "jobs": [
+        ["2026 →", "Ingénieur consultant indépendant", "MIDZ Engineering"],
+        ["2019–2026", "Responsable Bureau d'Études Capteurs & Responsable Laboratoire", "LOREME SAS"],
+        ["2018–2019", "Ingénieur consultant, conception produit", "HAYS"],
+        ["2018", "Responsable de ligne de production", "GRUAU Lorraine"],
+        ["2017", "Ingénieur Méthodes & Qualité (PFE)", "HEAVYMAT"]
+      ],
+      "eduHead": ["Statut", "Formation / certification"],
+      "edu": [
+        ["Diplôme 2018", "MSc Génie mécanique", "ENIM"],
+        ["Diplôme 2015", "Licence Génie mécanique", "ENSI Lomé"],
+        ["Formation suivie", "Master 2 Management de projet", "IAE Metz"],
+        ["Examen", "ISO/IEC 17025", "Lead Auditor, Lead Implementer, Internal Auditor"],
+        ["RS", "Prendre la parole en public", "France Compétences"]
+      ],
+      "more": "Parcours détaillé", "moreUrl": "/parcours/",
+      "more2": "Formation et certifications", "more2Url": "/formation/"
+    },
+    "contact": {
+      "label": "Contact",
+      "h2": "Vous avez un produit à développer, une ligne à améliorer ou un dossier de conformité à monter ?",
+      "go": "Écrire un message", "goUrl": "/contact/",
+      "dl": [["Email", "email"], ["LinkedIn", "linkedin"], ["CV", "cv"], ["Zone", "France · Luxembourg · Belgique · Allemagne · Suisse · Canada"]],
+      "cvText": "Télécharger (PDF)"
+    }
+  },
+  "en": {
+    "title": "Nazareth MIDZRATO — Mechanical engineer, industrial product development",
+    "description": "Mechanical engineer with 10 years in industry: product development, industrialisation, quality and ATEX/IECEx compliance, metrology. Independent engineering consultant — MIDZ Engineering.",
+    "kicker": "Mechanical engineer · independent consultant",
+    "h1": "Nazareth MIDZRATO",
+    "role": "Industrial Product & Engineering Manager",
+    "roleFr": "Mechanical Engineering · Product Development · Industrialisation · Technical Leadership · Compliance",
+    "lead": "I spent ten years in industry, more than six of them at LOREME, an instrumentation manufacturer in Metz, France, where I ran the sensor design office and the test laboratory. Since May 2026 I have been offering design, industrialisation, quality and metrology services under the MIDZ Engineering name.",
+    "ctas": [
+      { "label": "See my case studies", "url": "/en/case-studies/", "primary": true },
+      { "label": "Download my resume", "url": "/docs/resume-nazareth-midzrato.pdf" },
+      { "label": "Contact me", "url": "/en/contact/" }
+    ],
+    "photoAlt": "Portrait of Nazareth MIDZRATO",
+    "cart": [
+      ["Based in", "Hagondange, France"], ["Field", "Mechanical engineering"],
+      ["Missions", "On site · remote"], ["Languages", "French · English"]
+    ],
+    "figuresLabel": "Key figures",
+    "figures": [
+      ["10 yrs", "of industrial experience, 2013 → 2026"],
+      ["50+", "sensors and variants developed (LOREME)"],
+      ["150+", "product references managed (LOREME)"],
+      [">10%", "lower manufacturing costs on one sensor family"],
+      ["80+", "datasheets and product files"],
+      ["25", "operators I supported as technical lead"]
+    ],
+    "cycle": {
+      "label": "Scope",
+      "h2": "What I have handled, stage by stage",
+      "note": "Stages in blue are covered by a case study.",
+      "dim": "full life cycle of an industrial product",
+      "steps": [
+        ["Requirement", "Custom versions for industrial customers", false],
+        ["Design", "HEAVYMAT overhead cranes, HAYS assignments", true],
+        ["Development", "50+ sensors and variants", true],
+        ["Industrialisation", "Routings, one-piece flow", false],
+        ["Production", "Technical lead for 25 operators, GRUAU line", false],
+        ["Quality", "ATEX, IECEx, CE, ISO 9001, audits", true],
+        ["Testing", "Laboratory, ISO/IEC 17025 preparation", false],
+        ["Documentation", "80+ datasheets and product files", false]
+      ]
+    },
+    "cases": {
+      "label": "Case studies",
+      "h2": "Selected projects",
+      "all": "See all case studies",
+      "allUrl": "/en/case-studies/",
+      "read": "Read the case study",
+      "feat": {
+        "tag": "Final-year project · HEAVYMAT, 2017",
+        "call": "FIG. 01 — General arrangement · HEAVYMAT 2017",
+        "img": "projects/01-industrial-workshop-overhead-cranes/images/assembly-drawing.jpg",
+        "alt": "General arrangement drawing of the overhead cranes of an industrial workshop",
+        "h3": "Design of the overhead cranes for an industrial workshop",
+        "p": "Workshop layout, double-girder crane, single-girder crane, hoist and hook: complete design, from calculations to drawings and simulation.",
+        "dl": [["Role", "Complete design"], ["Tools", "SOLIDWORKS, Fusion 360"], ["Type", "Final-year project"]],
+        "url": "/en/case-studies/workshop-overhead-cranes/"
+      },
+      "items": [
+        { "ref": "LOREME", "ph": "LOREME image to come", "h3": "Temperature sensor range", "p": "Thermocouples and Pt100 probes, custom versions.", "res": "50+ sensors · 150+ refs", "url": "/en/case-studies/temperature-sensor-range/" },
+        { "ref": "LOREME", "ph": "Diagram of the cost-reduction levers", "h3": "Manufacturing cost reduction", "p": "Methods, cost prices, purchasing and design reviewed.", "res": ">10% on one family", "url": "/en/case-studies/manufacturing-cost-reduction/" },
+        { "ref": "LOREME", "ph": "Diagram of the ATEX / IECEx / CE process", "h3": "ATEX, IECEx and CE compliance", "p": "Regulatory files and audits.", "res": "ISO 9001 · ATEX · IECEx", "url": "/en/case-studies/atex-iecex-compliance/" }
+      ]
+    },
+    "career": {
+      "label": "Career",
+      "h2": "Experience and education",
+      "jobsHead": ["Period", "Position", "Company"],
+      "jobs": [
+        ["2026 →", "Independent engineering consultant", "MIDZ Engineering"],
+        ["2019–2026", "Head of Sensor Design Office & Head of Laboratory", "LOREME SAS"],
+        ["2018–2019", "Consultant Engineer, Product Design", "HAYS"],
+        ["2018", "Production Line Manager", "GRUAU Lorraine"],
+        ["2017", "Methods & Quality Engineer (final-year project)", "HEAVYMAT"]
+      ],
+      "eduHead": ["Status", "Education / certification"],
+      "edu": [
+        ["Degree 2018", "MSc Mechanical Engineering", "ENIM, France"],
+        ["Degree 2015", "Bachelor in Mechanical Engineering", "ENSI Lomé"],
+        ["Attended", "Master 2 Project Management", "IAE Metz"],
+        ["Exam", "ISO/IEC 17025", "Lead Auditor, Lead Implementer, Internal Auditor"],
+        ["RS", "Public speaking", "France Compétences certification"]
+      ],
+      "more": "Full career", "moreUrl": "/en/career/",
+      "more2": "Education and certifications", "more2Url": "/en/education/"
+    },
+    "contact": {
+      "label": "Contact",
+      "h2": "Do you have a product to develop, a line to improve or a compliance file to prepare?",
+      "go": "Send a message", "goUrl": "/en/contact/",
+      "dl": [["Email", "email"], ["LinkedIn", "linkedin"], ["Resume", "cv"], ["Area", "France · Luxembourg · Belgium · Germany · Switzerland · Canada"]],
+      "cvText": "Download (PDF)"
+    }
+  }
+}

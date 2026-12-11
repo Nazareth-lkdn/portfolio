@@ -1,0 +1,13 @@
+---
+layout: layouts/page.njk
+---
+<section class="blk">
+ <ol class="pillars">
+ {%- for p in pillars[lang] %}
+  <li><span class="n" aria-hidden="true">{{ "0" + loop.index }}</span>
+   <div><h2>{{ p.t }}</h2><p>{{ p.d }}</p></div>
+   <div class="proof"><b>{{ 'Preuves' if lang == 'fr' else 'Evidence' }}</b>{{ p.p }}<br>{% for l in p.l %}<a href="{{ l[1] }}">{{ l[0] }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</div></li>
+ {%- endfor %}
+ </ol>
+ {{ content | safe }}
+</section>

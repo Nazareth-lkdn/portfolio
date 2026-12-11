@@ -1,0 +1,34 @@
+---
+layout: layouts/page.njk
+---
+{%- set L = lang -%}{%- set lb = cases.labels[L] -%}
+<section class="blk">
+ <div class="filters" role="group" aria-label="{{ 'Filtrer par projet' if L == 'fr' else 'Filter by project' }}">
+  <button type="button" data-filter="all" aria-pressed="true">{{ 'Tout' if L == 'fr' else 'All' }}</button>
+  <button type="button" data-filter="pfe" aria-pressed="false">{{ lb.kinds.pfe }} — HEAVYMAT</button>
+  <button type="button" data-filter="academique" aria-pressed="false">{{ lb.kinds.aca }}</button>
+ </div>
+ {%- for c in cases.items %}{% if c.images.length %}
+ <div class="group" data-tags="pfe">
+  <h2>{{ c[L].title }} <span class="kind pfe">{{ lb.kinds.pfe }} · HEAVYMAT 2017</span></h2>
+  <div class="gal" data-gallery>
+  {%- for im in c.images %}{% set cap = im[1] if L == "fr" else im[2] %}
+   <figure><a href="/{{ im[0] }}" data-i="{{ loop.index0 }}" data-cap="{{ cap }}">
+   {%- if im[0].endsWith(".mp4") %}{% image "projects/01-industrial-workshop-overhead-cranes/images/3d-layout.jpg", cap, "(max-width: 1000px) 50vw, 300px" %}<span class="play">▶ {{ 'Vidéo' if L == 'fr' else 'Video' }}</span>
+   {%- else %}{% image im[0], cap, "(max-width: 1000px) 50vw, 300px" %}{% endif %}</a><figcaption>{{ cap }}</figcaption></figure>
+  {%- endfor %}
+  </div>
+ </div>
+ {%- endif %}{% endfor %}
+ {%- for a in cases.academic %}
+ <div class="group" data-tags="academique" id="{{ a.id }}">
+  <h2>{{ a[L] }} <span class="kind aca">{{ lb.kinds.aca }} · ENSI / ENIM</span></h2>
+  <div class="gal" data-gallery>
+  {%- for im in a.images %}
+   <figure><a href="/{{ im }}" data-i="{{ loop.index0 }}" data-cap="{{ a[L] }} — {{ loop.index }}/{{ a.images.length }}">{% image im, a[L] + " — " + loop.index, "(max-width: 1000px) 50vw, 300px" %}</a></figure>
+  {%- endfor %}
+  </div>
+ </div>
+ {%- endfor %}
+</section>
+{% include "partials/lightbox.njk" %}

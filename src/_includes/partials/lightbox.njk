@@ -1,0 +1,7 @@
+<dialog id="lightbox" aria-label="{{ 'Visionneuse' if lang == 'fr' else 'Viewer' }}">
+ <div class="lb-in"><img alt="" hidden><video controls playsinline preload="none" hidden></video></div>
+ <button class="lb-close" type="button" aria-label="{{ 'Fermer' if lang == 'fr' else 'Close' }}">✕</button>
+ <button class="lb-prev" type="button" aria-label="{{ 'Précédent' if lang == 'fr' else 'Previous' }}">‹</button>
+ <button class="lb-next" type="button" aria-label="{{ 'Suivant' if lang == 'fr' else 'Next' }}">›</button>
+ <p class="lb-cap"></p><span class="lb-count"></span>
+</dialog>

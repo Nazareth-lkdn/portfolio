@@ -1,0 +1,27 @@
+---
+layout: layouts/page.njk
+---
+{%- set L = lang -%}
+<section class="blk">
+ <div class="group">
+  <h2>{{ g.degrees }}</h2>
+  <ul class="docs">
+  {%- for d in career.degrees %}<li><span class="y">{{ d[L].status }}</span><span><b>{{ d[L].title }}</b><small>{{ d[L].org }}</small></span><span></span></li>{% endfor %}
+  </ul>
+ </div>
+ {%- for key in ["cert", "exam", "training", "online"] %}
+ <div class="group">
+  <h2>{{ career.certGroups[L][key] }}</h2>
+  <ul class="docs">
+  {%- for c in career.certs %}{% if c.group == key %}
+   <li><span class="y">{{ c.year }}</span><span><b>{{ c[L].title }}</b><small>{{ c[L].org }}</small></span><a class="pdf" href="{{ c.pdfEn if (L == 'en' and c.pdfEn) else c.pdf }}">PDF ↗</a></li>
+  {%- endif %}{% endfor %}
+  </ul>
+ </div>
+ {%- endfor %}
+ <div class="group">
+  <h2>{{ g.langs }}</h2>
+  <ul class="docs">{% for l in career.langs[L] %}<li><span class="y">{{ l[1] }}</span><span><b>{{ l[0] }}</b></span><span></span></li>{% endfor %}</ul>
+ </div>
+ {{ content | safe }}
+</section>

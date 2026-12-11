@@ -1,0 +1,71 @@
+{%- set L = lang -%}{%- set d = c[L] -%}{%- set lb = cases.labels[L] -%}
+{%- set base = "/realisations/" if L == "fr" else "/en/case-studies/" -%}
+<div class="phead">
+ <nav class="crumb" aria-label="{{ 'Fil d’Ariane' if L == 'fr' else 'Breadcrumb' }}"><a href="{{ '/' if L == 'fr' else '/en/' }}">{{ 'Accueil' if L == 'fr' else 'Home' }}</a> / <a href="{{ base }}">{{ lb.all }}</a></nav>
+ <p class="lbl"><span class="kind {{ c.kind }}">{{ lb.kinds[c.kind] }}</span> · {{ c.org }}</p>
+ <h1>{{ d.title }}</h1>
+ <p class="intro">{{ d.summary }}</p>
+</div>
+<dl class="case-meta">
+ <div><dt class="lbl">{{ lb.metaOrg }}</dt><dd>{{ c.org }}</dd></div>
+ <div><dt class="lbl">{{ lb.metaYear }}</dt><dd>{{ d.year }}</dd></div>
+ <div><dt class="lbl">{{ lb.metaKind }}</dt><dd>{{ lb.kinds[c.kind] }}</dd></div>
+ <div><dt class="lbl">{{ lb.metaRole }}</dt><dd>{{ d.role }}</dd></div>
+</dl>
+{%- if c.images.length %}
+<div class="feat flush">
+ {%- set hi = c.images[1] if c.images.length > 1 else c.images[0] %}{% set hiAlt = hi[1] if L == "fr" else hi[2] %}
+ <div class="m">{% image hi[0], hiAlt, "(max-width: 1000px) 100vw, 760px", "", true %}</div>
+ <div class="t"><p class="lbl">{{ lb.results }}</p>{% for r in d.results %}<p class="result">{{ r }}</p>{% endfor %}</div>
+</div>
+{%- endif %}
+{#- Sections affichées : celles qui ont un contenu (les encadrés « À compléter » seulement si site.showTodo) -#}
+{%- set vis = [] -%}
+{%- for k in ["context","problem","goals","role","constraints","method","solutions","tools","deliverables","results","lessons","skills"] -%}
+ {%- set v = d.roleText if k == "role" else d[k] -%}
+ {%- if (v and v.length) or (site.showTodo and d.todo[k]) %}{% set _ = vis.push(k) %}{% endif -%}
+{%- endfor -%}
+<div class="blk case-body">
+ <nav class="toc" aria-label="{{ 'Sommaire' if L == 'fr' else 'Contents' }}"><ol>
+ {%- for k in vis %}
+  <li><a href="#{{ k }}">{{ lb[k] }}</a></li>
+ {%- endfor %}
+ {%- if c.images.length %}<li><a href="#gallery">{{ lb.gallery }}</a></li>{% endif %}
+ </ol></nav>
+ <div>
+ {%- for k in vis %}
+  {%- set v = d.roleText if k == "role" else d[k] %}
+  <section id="{{ k }}" aria-labelledby="{{ k }}-h">
+   <h2 id="{{ k }}-h">{{ lb[k] }}</h2>
+   {%- if v and v.length %}
+    {%- if k == "results" %}{% for r in v %}<p class="result">{{ r }}</p>{% endfor %}
+    {%- elif k == "skills" or k == "tools" %}<ul class="pills">{% for r in v %}<li>{{ r }}</li>{% endfor %}</ul>
+    {%- elif v.length > 1 or k in ["solutions","deliverables"] %}<ul>{% for r in v %}<li>{{ r }}</li>{% endfor %}</ul>
+    {%- else %}<p>{{ v[0] }}</p>{% endif %}
+   {%- endif %}
+   {%- if site.showTodo and d.todo[k] %}<span class="todo">{{ d.todo[k] }}</span>{% endif %}
+  </section>
+ {%- endfor %}
+ {%- if c.images.length %}
+  <section id="gallery" aria-labelledby="gallery-h">
+   <h2 id="gallery-h">{{ lb.gallery }}</h2>
+   <div class="gal" data-gallery>
+   {%- for im in c.images %}
+    <figure><a href="/{{ im[0] }}" data-i="{{ loop.index0 }}" data-cap="{{ im[1 if L == 'fr' else 2] }}">
+     {%- if im[0].endsWith(".mp4") %}{% image "projects/01-industrial-workshop-overhead-cranes/images/3d-layout.jpg", im[1 if L == 'fr' else 2], "(max-width: 1000px) 50vw, 300px" %}<span class="play">▶ {{ 'Vidéo' if L == 'fr' else 'Video' }}</span>
+     {%- else %}{% image im[0], im[1 if L == 'fr' else 2], "(max-width: 1000px) 50vw, 300px" %}{% endif %}</a>
+     <figcaption>{{ im[1 if L == 'fr' else 2] }}</figcaption></figure>
+   {%- endfor %}
+   </div>
+  </section>
+ {%- endif %}
+  <p><a class="go" href="{{ '/contact/' if L == 'fr' else '/en/contact/' }}">{{ lb.contact }}</a></p>
+ </div>
+</div>
+{%- set prev = cases.items[pagination.pageNumber - 1] if pagination.pageNumber > 0 else cases.items[cases.items.length - 1] -%}
+{%- set nxt = cases.items[pagination.pageNumber + 1] if pagination.pageNumber < cases.items.length - 1 else cases.items[0] -%}
+<nav class="next" aria-label="{{ 'Autres études' if L == 'fr' else 'Other case studies' }}">
+ <a href="{{ base }}{{ prev.slug[L] }}/"><span class="lbl">{{ lb.prev }}</span><b>{{ prev[L].title }}</b></a>
+ <a href="{{ base }}{{ nxt.slug[L] }}/"><span class="lbl">{{ lb.next }} →</span><b>{{ nxt[L].title }}</b></a>
+</nav>
+{% include "partials/lightbox.njk" %}

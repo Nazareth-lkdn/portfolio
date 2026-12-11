@@ -1,0 +1,12 @@
+---
+layout: layouts/base.njk
+lang: en
+section: realisations
+pagination: { data: cases.items, size: 1, alias: c, addAllPagesToCollections: true }
+permalink: "/en/case-studies/{{ c.slug.en }}/"
+eleventyComputed:
+  key: "case-{{ c.id }}"
+  title: "{{ c.en.title }} — Nazareth MIDZRATO"
+  description: "{{ c.en.summary }}"
+---
+{% include "partials/case.njk" %}

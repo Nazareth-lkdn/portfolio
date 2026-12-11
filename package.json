@@ -1,0 +1,20 @@
+{
+  "name": "portfolio-v2",
+  "version": "1.0.0",
+  "description": "Site portfolio statique et bilingue (FR / EN) : parcours, compétences, réalisations et projets de conception mécanique (CAO).\r Il est publié avec **GitHub Pages**, sans serveur ni base de données : les visiteurs consultent le site, rien n'est modifiable depuis l'extérieur.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "@11ty/eleventy-img": "^7.1.1"
+  }
+}

@@ -1,0 +1,47 @@
+---
+layout: layouts/page.njk
+lang: fr
+key: contact
+section: contact
+permalink: /contact/
+title: "Contact — Nazareth MIDZRATO"
+description: "Contacter Nazareth MIDZRATO, ingénieur mécanique et consultant indépendant : développement produit, industrialisation, conformité ATEX/IECEx, métrologie."
+label: "Contact"
+heading: "Contact"
+intro: "Décrivez votre besoin en quelques lignes : le produit, les délais, les normes visées. Je vous réponds personnellement."
+---
+<section class="blk split">
+ <form class="form" id="form" novalidate action="{{ site.formAction }}" method="POST"
+   data-ajax="https://formsubmit.co/ajax/{{ site.email }}"
+   data-msg-missing="Merci de remplir votre nom, votre email et votre message."
+   data-msg-email="Adresse email invalide."
+   data-msg-sending="Envoi en cours…"
+   data-msg-ok="Merci, votre message a bien été envoyé."
+   data-msg-err="L’envoi a échoué. Écrivez-moi directement à {{ site.email }}.">
+  <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <input type="hidden" name="_subject" value="Portfolio — nouveau message">
+  <input type="hidden" name="_template" value="table">
+  <div class="row2">
+   <label><span>Nom <span aria-hidden="true">*</span></span><input name="name" type="text" autocomplete="name" required></label>
+   <label><span>Email <span aria-hidden="true">*</span></span><input name="email" type="email" autocomplete="email" required></label>
+  </div>
+  <div class="row2">
+   <label><span>Société</span><input name="company" type="text" autocomplete="organization"></label>
+   <label><span>Objet</span><input name="subject" type="text"></label>
+  </div>
+  <label><span>Message <span aria-hidden="true">*</span></span><textarea name="message" rows="7" required></textarea></label>
+  <p class="fine">* Champs obligatoires. Votre message est transmis par email via le service FormSubmit et n’est utilisé que pour vous répondre. <a href="/mentions-legales/#donnees">En savoir plus</a>.</p>
+  <button type="submit">Envoyer le message →</button>
+  <p class="form-status" role="status" aria-live="polite" hidden></p>
+ </form>
+ <aside>
+  <dl class="spec">
+   <dt>Email</dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd>
+   <dt>LinkedIn</dt><dd><a href="{{ site.linkedin }}" rel="noopener noreferrer">Nazareth MIDZRATO</a></dd>
+   <dt>CV</dt><dd><a href="{{ site.cv.fr }}">Français (PDF)</a> · <a href="{{ site.cv.en }}" hreflang="en">English (PDF)</a></dd>
+   <dt>Basé à</dt><dd>Hagondange, Moselle (57)</dd>
+   <dt>Zone</dt><dd>France, Luxembourg, Belgique, Allemagne, Suisse, Canada — sur site ou à distance</dd>
+   <dt>Activité</dt><dd><a href="https://midz.fr/" rel="noopener noreferrer">MIDZ Engineering · MIDZ Sensors</a></dd>
+  </dl>
+ </aside>
+</section>

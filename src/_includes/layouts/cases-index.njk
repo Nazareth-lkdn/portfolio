@@ -1,0 +1,28 @@
+---
+layout: layouts/page.njk
+---
+{%- set L = lang -%}{%- set lb = cases.labels[L] -%}
+{%- set base = "/realisations/" if L == "fr" else "/en/case-studies/" -%}
+<section class="blk">
+ <div class="filters" role="group" aria-label="{{ 'Filtrer par domaine' if L == 'fr' else 'Filter by field' }}">
+ {%- for f in cases.filters[L] %}<button type="button" data-filter="{{ f[0] }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ f[1] }}</button>{% endfor %}
+ </div>
+ <p class="lbl mb14"><span data-count>{{ cases.items.length + cases.academic.length }}</span> {{ 'éléments' if L == 'fr' else 'items' }}</p>
+ <div class="grid3">
+ {%- for c in cases.items %}
+  <article data-tags="{{ c.tags }}"{% if loop.first %} id="loreme"{% endif %}>
+   <div class="m{% if not c.images.length %} m-txt{% endif %}">{% if c.images.length %}{% image c.images[0][0], c.images[0][1 if L == "fr" else 2], "(max-width: 1000px) 100vw, 420px" %}{% else %}<span>{{ c[L].res }}</span>{% endif %}</div>
+   <div class="t"><span class="ref"><span class="kind {{ c.kind }}">{{ lb.kinds[c.kind] }}</span> · {{ c.org }}</span>
+    <h2><a href="{{ base }}{{ c.slug[L] }}/">{{ c[L].title }}</a></h2><p>{{ c[L].summary }}</p>{% if c.images.length %}<p class="res">{{ c[L].res }}</p>{% endif %}</div>
+  </article>
+ {%- endfor %}
+ {%- for a in cases.academic %}
+  <article data-tags="{{ a.tags }}">
+   <div class="m">{% image a.images[0], a[L], "(max-width: 1000px) 100vw, 420px" %}</div>
+   <div class="t"><span class="ref">ENSI / ENIM · <span class="kind aca">{{ lb.kinds.aca }}</span></span>
+    <h2><a href="{{ galleryUrl }}#{{ a.id }}">{{ a[L] }}</a></h2><p>{{ 'Modélisation et rendus 3D sous SOLIDWORKS et Fusion 360.' if L == 'fr' else '3D modelling and renders in SOLIDWORKS and Fusion 360.' }}</p><p class="res">{{ a.images.length }} {{ 'vues' if L == 'fr' else 'views' }}</p></div>
+  </article>
+ {%- endfor %}
+ </div>
+ <p class="more mt24"><a class="ref" href="{{ galleryUrl }}">{{ 'Galerie technique complète' if L == 'fr' else 'Full technical gallery' }}</a></p>
+</section>

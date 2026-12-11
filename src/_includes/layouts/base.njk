@@ -1,0 +1,69 @@
+{%- set t = site.t[lang] -%}
+{%- set other = "en" if lang == "fr" else "fr" -%}
+{%- set otherUrl = collections.all | altUrl(key, other) -%}
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; media-src 'self'; connect-src https://formsubmit.co; form-action https://formsubmit.co; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>{{ title | safe }}</title>
+<meta name="description" content="{{ description | safe }}">
+{%- if site.noindex %}
+<meta name="robots" content="noindex, nofollow">
+{%- endif %}
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<link rel="alternate" hreflang="{{ lang }}" href="{{ site.url }}{{ page.url }}">
+<link rel="alternate" hreflang="{{ other }}" href="{{ site.url }}{{ otherUrl }}">
+<link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ page.url if lang == 'fr' else otherUrl }}">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ title | safe }}">
+<meta property="og:description" content="{{ description | safe }}">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<meta property="og:locale" content="{{ 'fr_FR' if lang == 'fr' else 'en_GB' }}">
+<meta name="theme-color" content="#101D2D">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css">
+<script src="/assets/js/js-class.js"></script>
+{%- if schema %}
+<script type="application/ld+json">{{ schema | dump | safe }}</script>
+{%- endif %}
+</head>
+<body>
+<a class="skip" href="#main">{{ t.skip }}</a>
+<div class="sheet">
+<header class="top">
+ <div class="bar">
+  <a class="brand" href="{{ '/' if lang == 'fr' else '/en/' }}">N. MIDZRATO</a>
+  <nav id="nav" aria-label="{{ t.mainNav }}">
+   <ul>
+   {%- for item in site.nav[lang] %}
+    <li><a href="{{ item.url }}"{% if item.key == section %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+   {%- endfor %}
+    <li class="m-only"><a href="{{ site.cv[lang] }}">{{ t.cv }} (PDF)</a></li>
+    <li class="m-only"><a href="{{ t.contactUrl }}">{{ t.contact }}</a></li>
+    <li class="m-only"><a href="{{ otherUrl }}" hreflang="{{ other }}" lang="{{ other }}">{{ t.otherLangName }}</a></li>
+   </ul>
+  </nav>
+  <span class="lng"><a href="{{ site.cv[lang] }}">{{ t.cv }}</a><a href="{{ otherUrl }}" hreflang="{{ other }}" lang="{{ other }}" title="{{ t.otherLangName }}">{{ t.otherLang }}</a><button class="theme" type="button" id="theme" aria-pressed="false" aria-label="{{ t.theme }}" title="{{ t.theme }}">☾</button></span>
+  <a class="cta" href="{{ t.contactUrl }}">{{ t.contact }}</a>
+  <button class="menu" type="button" aria-controls="nav" aria-expanded="false" data-open="{{ t.menu }}" data-close="{{ t.close }}">{{ t.menu }}</button>
+ </div>
+</header>
+<main id="main">
+{{ content | safe }}
+</main>
+<footer class="foot">
+ <span>© {{ "" | year }} {{ site.name }}</span>
+ <span><a href="{{ t.engagementUrl }}">{{ t.engagement }}</a> · <a href="{{ t.legalUrl }}">{{ t.legal }}</a> · <a href="{{ site.linkedin }}" rel="noopener noreferrer">LinkedIn</a></span>
+</footer>
+</div>
+<script src="/assets/js/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+{
+  "jobs": [
+    {
+      "id": "midz", "logo": "assets/img/logo-midz-engineering.webp", "logoAlt": "MIDZ Engineering", "link": "https://midz.fr/",
+      "fr": { "when": "Depuis mai 2026", "title": "Ingénieur consultant indépendant — Bureau d'études externalisé & métrologie", "org": "MIDZ Engineering et MIDZ Sensors, marques de MIDZ ENTREPRISES SASU · Grand Est, France",
+        "items": ["Offre de conception mécanique 2D/3D : plans, vues éclatées, nomenclatures, calculs (3DEXPERIENCE, SOLIDWORKS, Fusion 360)", "Accompagnement à la conformité ATEX / IECEx / UL / FM", "Industrialisation (DFM/DFA, standardisation, AMDEC) et renfort de bureaux d'études", "Documentation technique et digitalisation produit : fiches techniques, brochures, catalogues", "Métrologie : étalonnage en laboratoire partenaire accrédité COFRAC (−40 °C à 1 100 °C) et suivi sur site", "MIDZ Sensors : distribution de capteurs de température et de niveau, conseil au choix et à l'intégration"],
+        "note": "Activité lancée en mai 2026 : ces éléments décrivent l'offre, pas des références clients." },
+      "en": { "when": "Since May 2026", "title": "Independent engineering consultant — Outsourced design office & metrology", "org": "MIDZ Engineering and MIDZ Sensors, brands of MIDZ ENTREPRISES SASU · Grand Est, France",
+        "items": ["2D/3D mechanical design services: drawings, exploded views, bills of materials, calculations (3DEXPERIENCE, SOLIDWORKS, Fusion 360)", "Support for ATEX / IECEx / UL / FM compliance", "Industrialisation (DFM/DFA, standardisation, FMEA) and design-office reinforcement", "Technical documentation and product digitalisation: datasheets, brochures, catalogues", "Metrology: calibration in a COFRAC-accredited partner laboratory (−40 °C to 1,100 °C) and on-site follow-up", "MIDZ Sensors: distribution of temperature and level sensors, advice on selection and integration"],
+        "note": "Business launched in May 2026: these items describe the services offered, not client references." }
+    },
+    {
+      "id": "loreme", "logo": "assets/img/logo-loreme.png", "logoAlt": "LOREME",
+      "fr": { "when": "Oct. 2019 – avr. 2026", "title": "Responsable Bureau d'Études Capteurs & Responsable Laboratoire", "org": "LOREME SAS · Metz, France · Instrumentation industrielle · CDI · également responsable technique de fabrication",
+        "items": ["Développement de 50+ nouveaux capteurs et versions spécifiques (thermocouples, Pt100)", "Gestion d'une gamme de 150+ références ; rédaction de 80+ fiches techniques et dossiers produits", "Référent technique de 25 opérateurs sur plusieurs ateliers ; management direct jusqu'à 8 personnes", "Management transverse avec 5 à 6 services ; formation des équipes de production au poste", "Réduction de plus de 10 % des coûts de fabrication d'une famille de capteurs", "Conformité ISO 9001, ATEX / IECEx et CE ; audits de certification, clients, internes et fournisseurs", "Pilotage du laboratoire d'essais et préparation interne à l'accréditation ISO/IEC 17025"] },
+      "en": { "when": "Oct 2019 – Apr 2026", "title": "Head of Sensor Design Office & Head of Laboratory", "org": "LOREME SAS · Metz, France · Industrial instrumentation · permanent contract · also technical manager for manufacturing",
+        "items": ["Developed 50+ new sensors and custom versions (thermocouples, Pt100)", "Managed a range of 150+ references; wrote 80+ datasheets and product files", "Technical lead for 25 operators across several workshops; direct management of up to 8 people", "Cross-functional work with 5 to 6 departments; on-the-job training of production teams", "Cut manufacturing costs by more than 10% on one sensor family", "ISO 9001, ATEX / IECEx and CE compliance; certification, customer, internal and supplier audits", "Ran the test laboratory and led the internal preparation for ISO/IEC 17025 accreditation"] }
+    },
+    {
+      "id": "hays", "logo": "assets/img/logo-hays.png", "logoAlt": "HAYS",
+      "fr": { "when": "Nov. 2018 – sept. 2019", "title": "Ingénieur consultant — Conception produit", "org": "HAYS · Nancy, France", "items": ["Conception et développement de produits en mode projet", "Réalisation de plans techniques et de brochures"] },
+      "en": { "when": "Nov 2018 – Sep 2019", "title": "Consultant Engineer — Product Design", "org": "HAYS · Nancy, France", "items": ["Project-based product design and development", "Technical drawings and brochures"] }
+    },
+    {
+      "id": "gruau", "logo": "assets/img/logo-gruau.png", "logoAlt": "GRUAU",
+      "fr": { "when": "Juin – sept. 2018", "title": "Responsable de ligne de production", "org": "GRUAU Lorraine · Metz, France", "items": ["Ligne d'assemblage en 2×8 : 2 équipes, 12 opérateurs", "Suivi du takt, des délais et amélioration continue"] },
+      "en": { "when": "Jun – Sep 2018", "title": "Production Line Manager", "org": "GRUAU Lorraine · Metz, France", "items": ["Two-shift assembly line: 2 teams, 12 operators", "Takt and lead-time monitoring, continuous improvement"] }
+    },
+    {
+      "id": "heavymat", "logo": "assets/img/logo-heavymat.png", "logoAlt": "HEAVYMAT Industry",
+      "fr": { "when": "Avr. – sept. 2017", "title": "Ingénieur Méthodes & Qualité (projet de fin d'études)", "org": "HEAVYMAT Industry · Lomé, Togo", "items": ["Mise en place d'une nouvelle ligne en flux pièce à pièce : +20 % de productivité", "Projet transverse impliquant 3 services et 35 personnes", "Conception complète des ponts roulants de l'atelier (SOLIDWORKS, Fusion 360)"] },
+      "en": { "when": "Apr – Sep 2017", "title": "Methods & Quality Engineer (final-year project)", "org": "HEAVYMAT Industry · Lomé, Togo", "items": ["Set up a new one-piece-flow line: +20% productivity", "Cross-functional project involving 3 departments and 35 people", "Complete design of the workshop's overhead cranes (SOLIDWORKS, Fusion 360)"] }
+    },
+    {
+      "id": "nukunu", "logo": "assets/img/logo-nukunu.png", "logoAlt": "NUKUNU",
+      "fr": { "when": "Étés 2013 – 2016", "title": "Superviseur de production & Chargé d'affaires", "org": "NUKUNU · Lomé, Togo · emplois d'été", "items": ["Encadrement de 2 équipes, 22 opérateurs", "Planification, indicateurs de performance et de sécurité, livraisons à l'heure"] },
+      "en": { "when": "Summers 2013 – 2016", "title": "Production Supervisor & Account Manager", "org": "NUKUNU · Lomé, Togo · summer jobs", "items": ["Supervised 2 teams, 22 operators", "Planning, performance and safety indicators, on-time deliveries"] }
+    }
+  ],
+  "degrees": [
+    { "fr": { "status": "Diplôme · 2018", "title": "MSc Génie mécanique — Conception, structures & procédés industriels", "org": "ENIM — Université de Lorraine · Metz, France" },
+      "en": { "status": "Degree · 2018", "title": "MSc Mechanical Engineering — Design, Structures & Industrial Processes", "org": "ENIM — University of Lorraine · Metz, France" } },
+    { "fr": { "status": "Diplôme · 2015", "title": "Licence Génie mécanique", "org": "ENSI — Université de Lomé · Togo" },
+      "en": { "status": "Degree · 2015", "title": "Bachelor's degree in Mechanical Engineering", "org": "ENSI — University of Lomé · Togo" } },
+    { "fr": { "status": "Formation suivie", "title": "Master 2 Management de projet", "org": "IAE Metz School of Management" },
+      "en": { "status": "Attended", "title": "Master 2 in Project Management", "org": "IAE Metz School of Management" } }
+  ],
+  "certs": [
+    { "group": "cert", "year": "2026", "pdf": "/docs/certificates/prise-de-parole-en-public.pdf",
+      "fr": { "title": "Prendre la parole en public avec assurance, pertinence et adaptabilité", "org": "Spontanez-vous · N° 2606NAZMID653 · certification enregistrée au Répertoire spécifique (France Compétences)" },
+      "en": { "title": "Public speaking with confidence, relevance and adaptability", "org": "Spontanez-vous · No. 2606NAZMID653 · certification registered with France Compétences (Répertoire spécifique)" } },
+    { "group": "exam", "year": "2026", "pdf": "/docs/certificates/iso-17025-lead-auditor.pdf",
+      "fr": { "title": "ISO/IEC 17025 Lead Auditor", "org": "The Knowledge Academy · N° TKA-4670245 · formation avec examen" },
+      "en": { "title": "ISO/IEC 17025 Lead Auditor", "org": "The Knowledge Academy · No. TKA-4670245 · training with exam" } },
+    { "group": "exam", "year": "2026", "pdf": "/docs/certificates/iso-17025-lead-implementer.pdf",
+      "fr": { "title": "ISO/IEC 17025 Lead Implementer", "org": "The Knowledge Academy · N° TKA-4670247 · formation avec examen" },
+      "en": { "title": "ISO/IEC 17025 Lead Implementer", "org": "The Knowledge Academy · No. TKA-4670247 · training with exam" } },
+    { "group": "exam", "year": "2026", "pdf": "/docs/certificates/iso-17025-internal-auditor.pdf",
+      "fr": { "title": "ISO/IEC 17025 Internal Auditor", "org": "The Knowledge Academy · N° 80479 · formation avec examen" },
+      "en": { "title": "ISO/IEC 17025 Internal Auditor", "org": "The Knowledge Academy · No. 80479 · training with exam" } },
+    { "group": "training", "year": "2024", "pdf": "/docs/certificates/gestion-de-projet-macertif-fr.pdf", "pdfEn": "/docs/certificates/gestion-de-projet-macertif-en.pdf",
+      "fr": { "title": "Gestion de projet prédictive et agile — 35 heures", "org": "MaCertif · attestation de formation" },
+      "en": { "title": "Predictive & agile project management — 35 hours", "org": "MaCertif · training certificate" } },
+    { "group": "online", "year": "2022", "pdf": "/docs/certificates/six-sigma-ceinture-verte.pdf",
+      "fr": { "title": "Six Sigma : la ceinture verte", "org": "LinkedIn Learning · PMI® PDU · attestation de suivi" },
+      "en": { "title": "Six Sigma: Green Belt", "org": "LinkedIn Learning · PMI® PDU · course completion" } },
+    { "group": "online", "year": "2022", "pdf": "/docs/certificates/lean-six-sigma-fondements.pdf",
+      "fr": { "title": "Les fondements du Lean Six Sigma", "org": "LinkedIn Learning · PMI® PDU · attestation de suivi" },
+      "en": { "title": "Lean Six Sigma Foundations", "org": "LinkedIn Learning · PMI® PDU · course completion" } },
+    { "group": "online", "year": "2022", "pdf": "/docs/certificates/supply-chain-operations-management.pdf",
+      "fr": { "title": "Supply Chain and Operations Management Tips", "org": "LinkedIn Learning · attestation de suivi" },
+      "en": { "title": "Supply Chain and Operations Management Tips", "org": "LinkedIn Learning · course completion" } },
+    { "group": "online", "year": "2022", "pdf": "/docs/certificates/excel-par-la-pratique.pdf",
+      "fr": { "title": "Maîtriser Excel par la pratique", "org": "LinkedIn Learning · attestation de suivi" },
+      "en": { "title": "Mastering Excel through practice", "org": "LinkedIn Learning · course completion" } },
+    { "group": "online", "year": "2022", "pdf": "/docs/certificates/sql-server-2016.pdf",
+      "fr": { "title": "SQL Server 2016 pour les développeurs", "org": "LinkedIn Learning · attestation de suivi" },
+      "en": { "title": "SQL Server 2016 for developers", "org": "LinkedIn Learning · course completion" } }
+  ],
+  "certGroups": {
+    "fr": { "cert": "Certification", "exam": "Certificats de formation avec examen", "training": "Attestation de formation", "online": "Formation continue en ligne — attestations de suivi" },
+    "en": { "cert": "Certification", "exam": "Training certificates with exam", "training": "Training certificate", "online": "Online continuing education — course completion" }
+  },
+  "langs": {
+    "fr": [["Français", "C2"], ["Anglais", "C1"], ["Russe", "notions"]],
+    "en": [["French", "C2"], ["English", "C1"], ["Russian", "basic"]]
+  }
+}

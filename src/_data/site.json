@@ -1,0 +1,66 @@
+{
+  "url": "https://nazareth.midz.fr",
+  "name": "Nazareth MIDZRATO",
+  "email": "midznazareth@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/nazareth-midzrato-66812a145/",
+  "formAction": "https://formsubmit.co/midznazareth@gmail.com",
+  "noindex": false,
+  "showTodo": false,
+  "phone": "+33 6 44 92 51 28",
+  "phoneHref": "+33644925128",
+  "cv": { "fr": "/docs/cv-nazareth-midzrato.pdf", "en": "/docs/resume-nazareth-midzrato.pdf" },
+  "nav": {
+    "fr": [
+      { "key": "realisations", "label": "Réalisations", "url": "/realisations/" },
+      { "key": "expertises", "label": "Expertises", "url": "/expertises/" },
+      { "key": "parcours", "label": "Parcours", "url": "/parcours/" },
+      { "key": "formation", "label": "Formation", "url": "/formation/" },
+      { "key": "entrepreneuriat", "label": "Entrepreneuriat", "url": "/entrepreneuriat/" },
+      { "key": "a-propos", "label": "À propos", "url": "/a-propos/" }
+    ],
+    "en": [
+      { "key": "realisations", "label": "Case studies", "url": "/en/case-studies/" },
+      { "key": "expertises", "label": "Expertise", "url": "/en/expertise/" },
+      { "key": "parcours", "label": "Career", "url": "/en/career/" },
+      { "key": "formation", "label": "Education", "url": "/en/education/" },
+      { "key": "entrepreneuriat", "label": "Ventures", "url": "/en/ventures/" },
+      { "key": "a-propos", "label": "About", "url": "/en/about/" }
+    ]
+  },
+  "t": {
+    "fr": {
+      "skip": "Aller au contenu",
+      "mainNav": "Navigation principale",
+      "menu": "Menu",
+      "theme": "Basculer le thème clair / sombre",
+      "close": "Fermer",
+      "contact": "Contact",
+      "contactUrl": "/contact/",
+      "cv": "CV",
+      "otherLang": "EN",
+      "otherLangName": "English version",
+      "legal": "Mentions légales et confidentialité",
+      "legalUrl": "/mentions-legales/",
+      "engagement": "Engagement et transmission",
+      "engagementUrl": "/engagement/",
+      "sheet": "Feuille"
+    },
+    "en": {
+      "skip": "Skip to content",
+      "mainNav": "Main navigation",
+      "menu": "Menu",
+      "theme": "Toggle light / dark theme",
+      "close": "Close",
+      "contact": "Contact",
+      "contactUrl": "/en/contact/",
+      "cv": "Resume",
+      "otherLang": "FR",
+      "otherLangName": "Version française",
+      "legal": "Legal notice and privacy",
+      "legalUrl": "/en/legal/",
+      "engagement": "Community and teaching",
+      "engagementUrl": "/en/community/",
+      "sheet": "Sheet"
+    }
+  }
+}

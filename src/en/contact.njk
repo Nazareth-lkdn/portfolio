@@ -1,0 +1,47 @@
+---
+layout: layouts/page.njk
+lang: en
+key: contact
+section: contact
+permalink: /en/contact/
+title: "Contact — Nazareth MIDZRATO"
+description: "Contact Nazareth MIDZRATO, mechanical engineer and independent consultant: product development, industrialisation, ATEX/IECEx compliance, metrology."
+label: "Contact"
+heading: "Contact"
+intro: "Tell me about your needs in a few lines: the product, the timeline, the standards involved. I will reply personally."
+---
+<section class="blk split">
+ <form class="form" id="form" novalidate action="{{ site.formAction }}" method="POST"
+   data-ajax="https://formsubmit.co/ajax/{{ site.email }}"
+   data-msg-missing="Please fill in your name, email and message."
+   data-msg-email="Invalid email address."
+   data-msg-sending="Sending…"
+   data-msg-ok="Thank you, your message has been sent."
+   data-msg-err="Sending failed. Please email me directly at {{ site.email }}.">
+  <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <input type="hidden" name="_subject" value="Portfolio (EN) — new message">
+  <input type="hidden" name="_template" value="table">
+  <div class="row2">
+   <label><span>Name <span aria-hidden="true">*</span></span><input name="name" type="text" autocomplete="name" required></label>
+   <label><span>Email <span aria-hidden="true">*</span></span><input name="email" type="email" autocomplete="email" required></label>
+  </div>
+  <div class="row2">
+   <label><span>Company</span><input name="company" type="text" autocomplete="organization"></label>
+   <label><span>Subject</span><input name="subject" type="text"></label>
+  </div>
+  <label><span>Message <span aria-hidden="true">*</span></span><textarea name="message" rows="7" required></textarea></label>
+  <p class="fine">* Required fields. Your message is sent by email through the FormSubmit service and is only used to reply to you. <a href="/en/legal/#data">Learn more</a>.</p>
+  <button type="submit">Send message →</button>
+  <p class="form-status" role="status" aria-live="polite" hidden></p>
+ </form>
+ <aside>
+  <dl class="spec">
+   <dt>Email</dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd>
+   <dt>LinkedIn</dt><dd><a href="{{ site.linkedin }}" rel="noopener noreferrer">Nazareth MIDZRATO</a></dd>
+   <dt>Resume</dt><dd><a href="{{ site.cv.en }}">English (PDF)</a> · <a href="{{ site.cv.fr }}" hreflang="fr">Français (PDF)</a></dd>
+   <dt>Based in</dt><dd>Hagondange, Moselle, France</dd>
+   <dt>Area</dt><dd>France, Luxembourg, Belgium, Germany, Switzerland, Canada — on site or remote</dd>
+   <dt>Business</dt><dd><a href="https://midz.fr/" rel="noopener noreferrer">MIDZ Engineering · MIDZ Sensors</a></dd>
+  </dl>
+ </aside>
+</section>

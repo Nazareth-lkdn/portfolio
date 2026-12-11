@@ -1,0 +1,25 @@
+---
+layout: layouts/home.njk
+lang: en
+key: home
+section: home
+permalink: /en/
+eleventyComputed:
+  title: "{{ home.en.title }}"
+  description: "{{ home.en.description }}"
+schema:
+  "@context": "https://schema.org"
+  "@type": "Person"
+  name: "Nazareth MIDZRATO"
+  jobTitle: "Industrial Product & Engineering Manager — Mechanical Engineer"
+  url: "https://nazareth.midz.fr/en/"
+  image: "https://nazareth.midz.fr/assets/img/photo-nazareth-midzrato.jpg"
+  address: { "@type": "PostalAddress", addressLocality: "Hagondange", addressCountry: "FR" }
+  alumniOf:
+    - { "@type": "CollegeOrUniversity", name: "École nationale d'ingénieurs de Metz (ENIM)" }
+    - { "@type": "CollegeOrUniversity", name: "École nationale supérieure d'ingénieurs de Lomé (ENSI)" }
+  worksFor: { "@type": "Organization", name: "MIDZ ENTREPRISES", url: "https://midz.fr" }
+  knowsAbout: ["Product development", "Industrialisation", "Industrial instrumentation", "Temperature metrology", "ATEX", "IECEx", "ISO/IEC 17025", "SOLIDWORKS"]
+  knowsLanguage: ["fr", "en"]
+  sameAs: ["https://www.linkedin.com/in/nazareth-midzrato-66812a145/"]
+---

@@ -1,0 +1,9 @@
+---
+layout: layouts/base.njk
+---
+<div class="phead">
+ {%- if crumb %}<nav class="crumb" aria-label="{{ 'Fil d’Ariane' if lang == 'fr' else 'Breadcrumb' }}"><a href="{{ '/' if lang == 'fr' else '/en/' }}">{{ 'Accueil' if lang == 'fr' else 'Home' }}</a>{% for c in crumb %} / <a href="{{ c[1] }}">{{ c[0] }}</a>{% endfor %}</nav>{% endif %}
+ <h1>{{ heading or title }}</h1>
+ {%- if intro %}<p class="intro">{{ intro }}</p>{% endif %}
+</div>
+{{ content | safe }}

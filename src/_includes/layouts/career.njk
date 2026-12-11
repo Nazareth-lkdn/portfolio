@@ -1,0 +1,21 @@
+---
+layout: layouts/page.njk
+---
+{%- set L = lang -%}
+<section class="blk">
+ <ol class="jobs">
+ {%- for j in career.jobs %}{% set d = j[L] %}
+  <li id="{{ j.id }}">
+   <div><time>{{ d.when }}</time>{% if j.logo %}<img class="logo" src="/{{ j.logo }}" alt="{{ j.logoAlt }}" loading="lazy">{% endif %}</div>
+   <div>
+    <h2>{{ d.title }}</h2>
+    <p class="org">{{ d.org }}{% if j.link %} · <a href="{{ j.link }}" rel="noopener noreferrer">{{ j.link | replace("https://","") | replace("/","") }}</a>{% endif %}</p>
+    <ul>{% for it in d.items %}<li>{{ it }}</li>{% endfor %}</ul>
+    {%- if d.note %}<p class="note">{{ d.note }}</p>{% endif %}
+    {%- if caseLinks[j.id] %}<a class="go" href="{{ caseLinks[j.id][1] }}">{{ caseLinks[j.id][0] }}</a>{% endif %}
+   </div>
+  </li>
+ {%- endfor %}
+ </ol>
+ {{ content | safe }}
+</section>

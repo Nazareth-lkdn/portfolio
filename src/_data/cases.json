@@ -1,0 +1,246 @@
+{
+  "labels": {
+    "fr": { "context": "Contexte", "problem": "Problématique", "goals": "Objectifs", "role": "Mon rôle", "constraints": "Contraintes", "method": "Méthodologie", "solutions": "Solutions", "tools": "Outils", "deliverables": "Livrables", "results": "Résultats", "lessons": "Enseignements", "skills": "Compétences mobilisées", "gallery": "Galerie",
+      "metaOrg": "Entreprise", "metaYear": "Période", "metaKind": "Nature", "metaRole": "Rôle", "prev": "Étude précédente", "next": "Étude suivante", "all": "Toutes les réalisations", "contact": "Un projet comparable ? Écrivez-moi",
+      "kinds": { "pro": "Professionnel", "pfe": "Projet de fin d'études", "aca": "Projet académique" } },
+    "en": { "context": "Context", "problem": "Problem", "goals": "Objectives", "role": "My role", "constraints": "Constraints", "method": "Method", "solutions": "Solutions", "tools": "Tools", "deliverables": "Deliverables", "results": "Results", "lessons": "Lessons learned", "skills": "Skills applied", "gallery": "Gallery",
+      "metaOrg": "Company", "metaYear": "Period", "metaKind": "Type", "metaRole": "Role", "prev": "Previous case", "next": "Next case", "all": "All case studies", "contact": "A similar project? Get in touch",
+      "kinds": { "pro": "Professional", "pfe": "Final-year project", "aca": "Academic project" } }
+  },
+  "filters": {
+    "fr": [["all", "Tout"], ["instrumentation", "Instrumentation"], ["conception", "Conception mécanique"], ["levage", "Levage et manutention"], ["industrialisation", "Industrialisation"], ["qualite", "Qualité et conformité"], ["essais", "Essais et métrologie"], ["academique", "Projets académiques"]],
+    "en": [["all", "All"], ["instrumentation", "Instrumentation"], ["conception", "Mechanical design"], ["levage", "Lifting & handling"], ["industrialisation", "Industrialisation"], ["qualite", "Quality & compliance"], ["essais", "Testing & metrology"], ["academique", "Academic projects"]]
+  },
+  "items": [
+    {
+      "id": "capteurs", "kind": "pro", "org": "LOREME", "tags": "instrumentation conception", "ref": "C1",
+      "slug": { "fr": "gamme-capteurs-temperature", "en": "temperature-sensor-range" },
+      "ph": { "fr": "Visuel LOREME à venir", "en": "LOREME image to come" },
+      "fr": {
+        "title": "Développement d'une gamme de capteurs de température",
+        "summary": "Thermocouples et sondes Pt100 : nouveaux produits et versions sur mesure pour des clients industriels.",
+        "res": "50+ capteurs · 150+ réf.", "year": "2019 – 2026", "role": "Responsable du bureau d'études capteurs",
+        "context": ["LOREME SAS, à Metz, conçoit et fabrique de l'instrumentation industrielle, dont une gamme de capteurs de température : capteurs industriels, capteurs déformables à isolation minérale, capteurs à câble et capteurs pour applications spéciales."],
+        "problem": [], "goals": [],
+        "roleText": ["Responsable du bureau d'études capteurs : développement des nouveaux capteurs, versions spécifiques, gestion de la gamme et documentation technique."],
+        "constraints": [], "method": [], "solutions": [],
+        "tools": [],
+        "deliverables": ["Nouveaux capteurs et versions sur mesure", "80+ fiches techniques et dossiers produits"],
+        "results": ["50+ nouveaux capteurs et versions spécifiques développés", "Gamme de 150+ références gérée", "80+ fiches techniques et dossiers produits rédigés"],
+        "lessons": [],
+        "skills": ["Thermocouples", "Pt100", "Développement produit", "Gestion de gamme", "Documentation technique"],
+        "todo": { "problem": "Quelles demandes clients ou quels marchés ont motivé ces développements ?", "goals": "Objectifs fixés (délais, coûts, nouvelles applications) ?", "constraints": "Plages de température, environnements, normes applicables ?", "method": "Étapes types d'un développement de capteur, de la demande au lancement ?", "solutions": "Un exemple de version sur mesure représentatif (sans donnée confidentielle) ?", "tools": "Logiciels et moyens utilisés (CAO, ERP, bancs) ?", "lessons": "Ce que ce poste vous a appris ?" }
+      },
+      "en": {
+        "title": "Developing a range of temperature sensors",
+        "summary": "Thermocouples and Pt100 probes: new products and custom versions for industrial customers.",
+        "res": "50+ sensors · 150+ refs", "year": "2019 – 2026", "role": "Head of the sensor design office",
+        "context": ["LOREME SAS, in Metz, France, designs and manufactures industrial instrumentation, including a range of temperature sensors: industrial sensors, mineral-insulated flexible sensors, cable sensors and sensors for special applications."],
+        "problem": [], "goals": [],
+        "roleText": ["Head of the sensor design office: development of new sensors, custom versions, range management and technical documentation."],
+        "constraints": [], "method": [], "solutions": [],
+        "tools": [],
+        "deliverables": ["New sensors and custom versions", "80+ datasheets and product files"],
+        "results": ["50+ new sensors and custom versions developed", "Range of 150+ references managed", "80+ datasheets and product files written"],
+        "lessons": [],
+        "skills": ["Thermocouples", "Pt100", "Product development", "Range management", "Technical documentation"],
+        "todo": { "problem": "Which customer requests or markets drove these developments?", "goals": "Objectives set (lead times, costs, new applications)?", "constraints": "Temperature ranges, environments, applicable standards?", "method": "Typical steps of a sensor development, from request to launch?", "solutions": "A representative custom version (without confidential data)?", "tools": "Software and resources used (CAD, ERP, test benches)?", "lessons": "What did this role teach you?" }
+      },
+      "images": []
+    },
+    {
+      "id": "couts", "kind": "pro", "org": "LOREME", "tags": "industrialisation", "ref": "C2",
+      "slug": { "fr": "reduction-couts-fabrication", "en": "manufacturing-cost-reduction" },
+      "ph": { "fr": "Schéma des leviers de réduction des coûts", "en": "Diagram of the cost-reduction levers" },
+      "fr": {
+        "title": "Réduction de plus de 10 % des coûts de fabrication d'une famille de capteurs",
+        "summary": "Méthodes de fabrication, prix de revient, achats et conception revus sur une famille de produits.",
+        "res": "> 10 % sur une famille", "year": "2019 – 2026", "role": "Responsable bureau d'études et responsable technique fabrication",
+        "context": ["Chez LOREME, en plus du bureau d'études, j'étais responsable technique de la fabrication. Une famille de capteurs a fait l'objet d'une démarche de réduction des coûts."],
+        "problem": [], "goals": [],
+        "roleText": ["Démarche menée dans le cadre de mes fonctions de responsable bureau d'études et de responsable technique de fabrication."],
+        "constraints": [],
+        "method": ["Quatre leviers combinés : méthodes de fabrication, prix de revient, achats et matières, conception."],
+        "solutions": ["Optimisation des méthodes de fabrication", "Recalcul des prix de revient", "Révision des achats et des matières", "Évolutions de conception du produit"],
+        "tools": [], "deliverables": [],
+        "results": ["Plus de 10 % de coûts de fabrication en moins sur la famille de capteurs concernée"],
+        "lessons": [],
+        "skills": ["Analyse des coûts", "Méthodes de fabrication", "Achats", "Conception à coût objectif"],
+        "todo": { "problem": "Quelle famille de capteurs, et pourquoi elle ?", "goals": "Objectif chiffré de départ ?", "constraints": "Contraintes à respecter (qualité, certifications, délais) ?", "tools": "Outils utilisés (tableur, ERP, analyse de la valeur) ?", "deliverables": "Livrables (gammes, nomenclatures, nouveaux prix) ?", "lessons": "Ce que vous en retenez ?" }
+      },
+      "en": {
+        "title": "Cutting manufacturing costs by more than 10% on one sensor family",
+        "summary": "Manufacturing methods, cost prices, purchasing and design reviewed on one product family.",
+        "res": "> 10% on one family", "year": "2019 – 2026", "role": "Head of design office and technical manager for manufacturing",
+        "context": ["At LOREME, in addition to the design office, I was technical manager for manufacturing. One sensor family went through a cost-reduction effort."],
+        "problem": [], "goals": [],
+        "roleText": ["Carried out as part of my roles as head of design office and technical manager for manufacturing."],
+        "constraints": [],
+        "method": ["Four combined levers: manufacturing methods, cost prices, purchasing and materials, design."],
+        "solutions": ["Optimised manufacturing methods", "Recalculated cost prices", "Reviewed purchasing and materials", "Product design changes"],
+        "tools": [], "deliverables": [],
+        "results": ["Manufacturing costs cut by more than 10% on the sensor family concerned"],
+        "lessons": [],
+        "skills": ["Cost analysis", "Manufacturing methods", "Purchasing", "Design to cost"],
+        "todo": { "problem": "Which sensor family, and why?", "goals": "Initial quantified target?", "constraints": "Constraints to respect (quality, certifications, lead times)?", "tools": "Tools used (spreadsheet, ERP, value analysis)?", "deliverables": "Deliverables (routings, bills of materials, new prices)?", "lessons": "What did you learn from it?" }
+      },
+      "images": []
+    },
+    {
+      "id": "atex", "kind": "pro", "org": "LOREME", "tags": "qualite instrumentation", "ref": "C3",
+      "slug": { "fr": "conformite-atex-iecex", "en": "atex-iecex-compliance" },
+      "ph": { "fr": "Schéma du processus ATEX / IECEx / CE", "en": "Diagram of the ATEX / IECEx / CE process" },
+      "fr": {
+        "title": "Conformité ATEX, IECEx et marquage CE",
+        "summary": "Dossiers réglementaires, système qualité ISO 9001 et audits de certification, clients, internes et fournisseurs.",
+        "res": "ISO 9001 · ATEX · IECEx · CE", "year": "2019 – 2026", "role": "Responsable bureau d'études capteurs",
+        "context": ["Les capteurs destinés aux atmosphères explosives doivent être certifiés ATEX (Europe) ou IECEx (international) ; les produits mis sur le marché européen portent le marquage CE."],
+        "problem": [], "goals": [],
+        "roleText": ["Prise en charge de la conformité des produits : ISO 9001, ATEX / IECEx et CE, et participation aux audits."],
+        "constraints": [], "method": [], "solutions": [], "tools": [],
+        "deliverables": ["Dossiers de conformité produits"],
+        "results": ["Conformité ISO 9001, ATEX / IECEx et CE assurée sur les produits du périmètre", "Audits menés ou suivis : certification, clients, internes, fournisseurs"],
+        "lessons": [],
+        "skills": ["ATEX", "IECEx", "Marquage CE", "ISO 9001", "Audits qualité"],
+        "todo": { "problem": "Quels produits ou quelles familles étaient concernés ?", "goals": "Nouvelles certifications obtenues ou maintenues ?", "constraints": "Organisme notifié (si citable), modes de protection ?", "method": "Votre déroulé type d'un dossier ATEX / IECEx ?", "solutions": "Un exemple de difficulté résolue ?", "tools": "Outils et référentiels utilisés ?", "lessons": "Ce que vous en retenez ?" }
+      },
+      "en": {
+        "title": "ATEX, IECEx compliance and CE marking",
+        "summary": "Regulatory files, ISO 9001 quality system, and certification, customer, internal and supplier audits.",
+        "res": "ISO 9001 · ATEX · IECEx · CE", "year": "2019 – 2026", "role": "Head of the sensor design office",
+        "context": ["Sensors intended for explosive atmospheres must be certified ATEX (Europe) or IECEx (international); products placed on the European market carry the CE marking."],
+        "problem": [], "goals": [],
+        "roleText": ["Responsible for product compliance: ISO 9001, ATEX / IECEx and CE, and involvement in audits."],
+        "constraints": [], "method": [], "solutions": [], "tools": [],
+        "deliverables": ["Product compliance files"],
+        "results": ["ISO 9001, ATEX / IECEx and CE compliance ensured for products in scope", "Audits led or followed: certification, customer, internal, supplier"],
+        "lessons": [],
+        "skills": ["ATEX", "IECEx", "CE marking", "ISO 9001", "Quality audits"],
+        "todo": { "problem": "Which products or families were concerned?", "goals": "New certifications obtained or maintained?", "constraints": "Notified body (if it can be named), protection methods?", "method": "Your typical ATEX / IECEx file process?", "solutions": "An example of a problem solved?", "tools": "Tools and reference standards used?", "lessons": "What did you learn from it?" }
+      },
+      "images": []
+    },
+    {
+      "id": "labo", "kind": "pro", "org": "LOREME", "tags": "essais qualite", "ref": "C4",
+      "slug": { "fr": "laboratoire-essais-iso-17025", "en": "test-laboratory-iso-17025" },
+      "ph": { "fr": "Schéma : laboratoire d'essais et exigences ISO/IEC 17025", "en": "Diagram: test laboratory and ISO/IEC 17025 requirements" },
+      "fr": {
+        "title": "Laboratoire d'essais et préparation à l'ISO/IEC 17025",
+        "summary": "Pilotage du laboratoire et préparation interne de la démarche d'accréditation.",
+        "res": "Préparation interne", "year": "2019 – 2026", "role": "Responsable laboratoire",
+        "context": ["L'accréditation ISO/IEC 17025, délivrée en France par le COFRAC, atteste de la compétence d'un laboratoire d'essais ou d'étalonnage. Chez LOREME, la démarche était au stade de la préparation interne à mon départ, en avril 2026 : aucun dossier n'avait encore été déposé."],
+        "problem": [], "goals": [],
+        "roleText": ["Responsable du laboratoire d'essais ; lancement et conduite de la préparation interne à l'accréditation."],
+        "constraints": [], "method": [], "solutions": [], "tools": [], "deliverables": [],
+        "results": ["Préparation interne engagée : système qualité et méthodes du laboratoire", "Certificats de formation avec examen : ISO/IEC 17025 Lead Auditor, Lead Implementer, Internal Auditor (2026)"],
+        "lessons": [],
+        "skills": ["ISO/IEC 17025", "Pilotage de laboratoire", "Système qualité", "Essais"],
+        "todo": { "problem": "Pourquoi viser l'accréditation (clients, marchés) ?", "goals": "Périmètre visé (essais, étalonnages, plages) ?", "constraints": "Taille du laboratoire, moyens disponibles ?", "method": "Étapes réalisées (procédures, validation des méthodes, incertitudes) ?", "tools": "Équipements et logiciels ?", "deliverables": "Documents produits ?", "lessons": "Ce que vous en retenez ?" }
+      },
+      "en": {
+        "title": "Test laboratory and ISO/IEC 17025 preparation",
+        "summary": "Ran the laboratory and led the internal preparation for accreditation.",
+        "res": "Internal preparation", "year": "2019 – 2026", "role": "Head of laboratory",
+        "context": ["ISO/IEC 17025 accreditation, granted in France by COFRAC, attests the competence of a testing or calibration laboratory. At LOREME, the effort was at the internal preparation stage when I left in April 2026: no application had been filed yet."],
+        "problem": [], "goals": [],
+        "roleText": ["Head of the test laboratory; launched and led the internal preparation for accreditation."],
+        "constraints": [], "method": [], "solutions": [], "tools": [], "deliverables": [],
+        "results": ["Internal preparation under way: quality system and laboratory methods", "Training certificates with exam: ISO/IEC 17025 Lead Auditor, Lead Implementer, Internal Auditor (2026)"],
+        "lessons": [],
+        "skills": ["ISO/IEC 17025", "Laboratory management", "Quality system", "Testing"],
+        "todo": { "problem": "Why aim for accreditation (customers, markets)?", "goals": "Target scope (tests, calibrations, ranges)?", "constraints": "Laboratory size, available resources?", "method": "Steps completed (procedures, method validation, uncertainties)?", "tools": "Equipment and software?", "deliverables": "Documents produced?", "lessons": "What did you learn from it?" }
+      },
+      "images": []
+    },
+    {
+      "id": "ponts", "kind": "pfe", "org": "HEAVYMAT", "tags": "conception levage", "ref": "C5",
+      "slug": { "fr": "ponts-roulants-atelier", "en": "workshop-overhead-cranes" },
+      "fr": {
+        "title": "Conception des ponts roulants d'un atelier industriel",
+        "summary": "Implantation de l'atelier, pont bipoutre, pont monopoutre, palan et crochet : conception complète.",
+        "res": "Conception complète", "year": "Avr. – sept. 2017", "role": "Ingénieur Méthodes & Qualité (projet de fin d'études)",
+        "context": ["Projet de fin d'études réalisé chez HEAVYMAT Industry, à Lomé (Togo)."],
+        "problem": [], "goals": [],
+        "roleText": ["Conception complète : calculs, modélisation 3D, plans et simulation."],
+        "constraints": [], "method": [],
+        "solutions": ["Implantation 3D des ponts roulants dans l'atelier", "Pont roulant bipoutre", "Pont roulant monopoutre et son sommier", "Réducteur de treuil et moufle à crochet"],
+        "tools": ["SOLIDWORKS", "Fusion 360"],
+        "deliverables": ["Implantation 3D", "Plan d'ensemble", "Simulation et animation d'assemblage", "Rendus 3D des sous-ensembles"],
+        "results": ["Dossier de conception complet de l'équipement de levage de l'atelier"],
+        "lessons": [],
+        "skills": ["Conception mécanique", "Calcul de structures", "CAO 3D", "Mise en plan", "Simulation"],
+        "todo": { "problem": "Besoin de levage de l'atelier (charges, fréquence) ?", "goals": "Capacités de levage et portées visées ?", "constraints": "Normes de calcul (FEM, Eurocodes…), contraintes du bâtiment ?", "method": "Démarche de dimensionnement ?", "lessons": "Ce que ce projet vous a appris ?" }
+      },
+      "en": {
+        "title": "Designing the overhead cranes of an industrial workshop",
+        "summary": "Workshop layout, double-girder crane, single-girder crane, hoist and hook: complete design.",
+        "res": "Complete design", "year": "Apr – Sep 2017", "role": "Methods & Quality Engineer (final-year project)",
+        "context": ["Final-year project carried out at HEAVYMAT Industry, Lomé (Togo)."],
+        "problem": [], "goals": [],
+        "roleText": ["Complete design: calculations, 3D modelling, drawings and simulation."],
+        "constraints": [], "method": [],
+        "solutions": ["3D layout of the cranes in the workshop", "Double-girder overhead crane", "Single-girder overhead crane and end carriage", "Hoist gear unit and hook block"],
+        "tools": ["SOLIDWORKS", "Fusion 360"],
+        "deliverables": ["3D layout", "General arrangement drawing", "Simulation and assembly animation", "3D renders of the sub-assemblies"],
+        "results": ["Complete design file for the workshop's lifting equipment"],
+        "lessons": [],
+        "skills": ["Mechanical design", "Structural calculation", "3D CAD", "Drafting", "Simulation"],
+        "todo": { "problem": "Lifting needs of the workshop (loads, frequency)?", "goals": "Target lifting capacities and spans?", "constraints": "Design codes (FEM, Eurocodes…), building constraints?", "method": "Sizing approach?", "lessons": "What did this project teach you?" }
+      },
+      "images": [
+        ["projects/01-industrial-workshop-overhead-cranes/images/3d-layout.jpg", "Implantation 3D de l'atelier", "3D workshop layout"],
+        ["projects/01-industrial-workshop-overhead-cranes/images/assembly-drawing.jpg", "Plan d'ensemble", "General arrangement drawing"],
+        ["projects/01-industrial-workshop-overhead-cranes/videos/simulation.mp4", "Simulation", "Simulation"],
+        ["projects/01-industrial-workshop-overhead-cranes/videos/assembly-animation.mp4", "Animation d'assemblage", "Assembly animation"],
+        ["projects/03-double-girder-overhead-crane/images/render-01.jpg", "Pont roulant bipoutre — rendu", "Double-girder crane — render"],
+        ["projects/03-double-girder-overhead-crane/images/render-02.jpg", "Pont roulant bipoutre — rendu", "Double-girder crane — render"],
+        ["projects/04-single-girder-overhead-crane/images/end-carriage-detail.jpg", "Pont monopoutre — détail du sommier", "Single-girder crane — end carriage"],
+        ["projects/05-hoist-and-hook-components/images/hoist-gear-unit-render.jpg", "Réducteur de treuil", "Hoist gear unit"],
+        ["projects/05-hoist-and-hook-components/images/hook-block-render-01.jpg", "Moufle à crochet", "Hook block"],
+        ["projects/05-hoist-and-hook-components/images/hook-block-render-02.jpg", "Moufle à crochet", "Hook block"]
+      ]
+    },
+    {
+      "id": "flux", "kind": "pfe", "org": "HEAVYMAT", "tags": "industrialisation", "ref": "C6",
+      "slug": { "fr": "ligne-flux-piece-a-piece", "en": "one-piece-flow-line" },
+      "ph": { "fr": "Schéma avant / après de la ligne", "en": "Before / after line diagram" },
+      "fr": {
+        "title": "Ligne de production en flux pièce à pièce",
+        "summary": "Mise en place d'une nouvelle ligne en flux pièce à pièce, avec 3 services et 35 personnes.",
+        "res": "+20 % de productivité", "year": "Avr. – sept. 2017", "role": "Ingénieur Méthodes & Qualité (projet de fin d'études)",
+        "context": ["Projet de fin d'études chez HEAVYMAT Industry, à Lomé (Togo). Résultat obtenu dans un cadre académique, en entreprise."],
+        "problem": [], "goals": [],
+        "roleText": ["Conception et mise en place de la nouvelle ligne, en coordination avec 3 services."],
+        "constraints": [], "method": [], "solutions": ["Passage à un flux pièce à pièce sur une nouvelle ligne de production"], "tools": [], "deliverables": [],
+        "results": ["+20 % de productivité", "Projet transverse : 3 services, 35 personnes"],
+        "lessons": [],
+        "skills": ["Flux pièce à pièce", "Lean", "Méthodes", "Conduite du changement"],
+        "todo": { "problem": "Produit fabriqué et difficulté de départ ?", "goals": "Indicateurs suivis (temps de cycle, en-cours, takt) ?", "constraints": "Contraintes de l'atelier ?", "method": "Étapes : analyse, implantation, équilibrage, formation ?", "tools": "Outils (VSM, chronométrage, 5S…) ?", "deliverables": "Livrables (implantation, standards de travail) ?", "lessons": "Ce que vous en retenez ?" }
+      },
+      "en": {
+        "title": "One-piece-flow production line",
+        "summary": "Set up a new one-piece-flow line, with 3 departments and 35 people.",
+        "res": "+20% productivity", "year": "Apr – Sep 2017", "role": "Methods & Quality Engineer (final-year project)",
+        "context": ["Final-year project at HEAVYMAT Industry, Lomé (Togo). Result obtained in an academic setting, within the company."],
+        "problem": [], "goals": [],
+        "roleText": ["Designed and set up the new line, in coordination with 3 departments."],
+        "constraints": [], "method": [], "solutions": ["Switch to one-piece flow on a new production line"], "tools": [], "deliverables": [],
+        "results": ["+20% productivity", "Cross-functional project: 3 departments, 35 people"],
+        "lessons": [],
+        "skills": ["One-piece flow", "Lean", "Methods", "Change management"],
+        "todo": { "problem": "Product made and initial difficulty?", "goals": "Indicators tracked (cycle time, WIP, takt)?", "constraints": "Workshop constraints?", "method": "Steps: analysis, layout, balancing, training?", "tools": "Tools (VSM, time studies, 5S…)?", "deliverables": "Deliverables (layout, standard work)?", "lessons": "What did you learn from it?" }
+      },
+      "images": []
+    }
+  ],
+  "academic": [
+    { "id": "levage-mobile", "fr": "Dispositif de levage mobile", "en": "Mobile lifting device", "tags": "conception levage academique",
+      "images": ["projects/02-mobile-lifting-device/images/view-01.jpg", "projects/02-mobile-lifting-device/images/view-03.jpg", "projects/02-mobile-lifting-device/images/view-04.jpg", "projects/02-mobile-lifting-device/images/view-05.jpg", "projects/02-mobile-lifting-device/images/view-06.jpg", "projects/02-mobile-lifting-device/images/view-07.jpg", "projects/02-mobile-lifting-device/images/view-08.jpg", "projects/02-mobile-lifting-device/images/view-02.jpg"] },
+    { "id": "tombereau", "fr": "Camion benne", "en": "Dump truck", "tags": "conception academique",
+      "images": ["projects/06-dump-truck/images/side-view.jpg", "projects/06-dump-truck/images/rear-view.jpg", "projects/06-dump-truck/images/tipping-body-raised.jpg"] },
+    { "id": "convoyeur", "fr": "Convoyeur à bande", "en": "Belt conveyor", "tags": "conception levage academique",
+      "images": ["projects/07-belt-conveyor/images/overview.jpg", "projects/07-belt-conveyor/images/side-view.jpg", "projects/07-belt-conveyor/images/detail-view.jpg"] },
+    { "id": "chargeuse", "fr": "Chargeuse sur pneus", "en": "Wheel loader", "tags": "conception academique",
+      "images": ["projects/08-wheel-loader/images/render-01.jpg", "projects/08-wheel-loader/images/render-02.jpg", "projects/08-wheel-loader/images/render-03.jpg"] }
+  ]
+}

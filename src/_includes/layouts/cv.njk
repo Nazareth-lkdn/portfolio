@@ -1,0 +1,22 @@
+---
+layout: layouts/page.njk
+---
+{%- set L = lang -%}
+<section class="blk cv-page">
+ <p class="more cv-dl"><a class="ref" href="{{ site.cv[L] }}">{{ 'Télécharger le CV (PDF)' if L == 'fr' else 'Download the resume (PDF)' }}</a> · <a class="ref" href="{{ site.cv['en' if L == 'fr' else 'fr'] }}" hreflang="{{ 'en' if L == 'fr' else 'fr' }}">{{ 'English version (PDF)' if L == 'fr' else 'Version française (PDF)' }}</a></p>
+ <dl class="spec cv-id">
+  <dt>{{ 'Contact' }}</dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a> · <a href="tel:{{ site.phoneHref }}">{{ site.phone }}</a> · <a href="{{ site.linkedin }}" rel="noopener noreferrer">linkedin.com/in/nazareth-midzrato</a></dd>
+  <dt>{{ 'Basé à' if L == 'fr' else 'Based in' }}</dt><dd>Hagondange (57), France</dd>
+  <dt>{{ 'Langues' if L == 'fr' else 'Languages' }}</dt><dd>{% for l in career.langs[L] %}{{ l[0] }} {{ l[1] }}{% if not loop.last %} · {% endif %}{% endfor %}</dd>
+ </dl>
+ <div class="group"><h2>{{ 'Expérience' if L == 'fr' else 'Experience' }}</h2>
+ <ol class="jobs">
+ {%- for j in career.jobs %}{% set d = j[L] %}
+  <li><div><time>{{ d.when }}</time></div><div><h3>{{ d.title }}</h3><p class="org">{{ d.org }}</p><ul>{% for it in d.items %}<li>{{ it }}</li>{% endfor %}</ul></div></li>
+ {%- endfor %}
+ </ol></div>
+ <div class="group"><h2>{{ 'Formation' if L == 'fr' else 'Education' }}</h2>
+  <ul class="docs">{% for d in career.degrees %}<li><span class="y">{{ d[L].status }}</span><span><b>{{ d[L].title }}</b><small>{{ d[L].org }}</small></span><span></span></li>{% endfor %}</ul></div>
+ <div class="group"><h2>{{ 'Certifications et formation continue' if L == 'fr' else 'Certifications and continuing education' }}</h2>
+  <ul class="docs">{% for c in career.certs %}<li><span class="y">{{ c.year }}</span><span><b>{{ c[L].title }}</b><small>{{ c[L].org }}</small></span><span></span></li>{% endfor %}</ul></div>
+</section>
