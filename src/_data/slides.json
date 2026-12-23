@@ -1,0 +1,204 @@
+{
+  "fr": {
+    "ui": {
+      "label": "Portrait et réalisations en images",
+      "prev": "Image précédente",
+      "next": "Image suivante",
+      "pause": "Mettre en pause",
+      "play": "Lancer le défilement"
+    },
+    "portrait": "Ingénieur mécanique",
+    "video": {
+      "src": "/projects/01-industrial-workshop-overhead-cranes/videos/simulation.mp4",
+      "poster": "/projects/01-industrial-workshop-overhead-cranes/images/3d-layout.jpg",
+      "t": "Ponts roulants d'atelier, simulation",
+      "n": "Projet de fin d'études, 2017",
+      "url": "/realisations/ponts-roulants-atelier/"
+    },
+    "slides": [
+      {
+        "img": "projects/03-double-girder-overhead-crane/images/render-01.jpg",
+        "t": "Pont roulant bipoutre",
+        "n": "Projet de fin d'études, 2017",
+        "url": "/realisations/ponts-roulants-atelier/"
+      },
+      {
+        "img": "projects/04-single-girder-overhead-crane/images/end-carriage-detail.jpg",
+        "t": "Pont roulant monopoutre",
+        "n": "Projet de fin d'études, 2017",
+        "url": "/realisations/ponts-roulants-atelier/"
+      },
+      {
+        "img": "projects/07-belt-conveyor/images/overview.jpg",
+        "t": "Convoyeur à bande",
+        "n": "Projet académique",
+        "url": "/realisations/galerie/"
+      }
+    ],
+    "strip": {
+      "label": "En images",
+      "h2": "Modèles 3D <em>et rendus</em>",
+      "all": "Voir la galerie",
+      "allUrl": "/realisations/galerie/",
+      "items": [
+        {
+          "img": "projects/01-industrial-workshop-overhead-cranes/images/3d-layout.jpg",
+          "t": "Implantation 3D de l'atelier",
+          "n": "Projet de fin d'études, 2017",
+          "url": "/realisations/ponts-roulants-atelier/"
+        },
+        {
+          "img": "projects/05-hoist-and-hook-components/images/hoist-gear-unit-render.jpg",
+          "t": "Réducteur de treuil",
+          "n": "Projet de fin d'études, 2017",
+          "url": "/realisations/ponts-roulants-atelier/"
+        },
+        {
+          "img": "projects/02-mobile-lifting-device/images/view-01.jpg",
+          "t": "Dispositif de levage mobile",
+          "n": "Projet académique",
+          "url": "/realisations/galerie/"
+        },
+        {
+          "img": "projects/06-dump-truck/images/tipping-body-raised.jpg",
+          "t": "Camion benne",
+          "n": "Projet académique",
+          "url": "/realisations/galerie/"
+        },
+        {
+          "img": "projects/07-belt-conveyor/images/detail-view.jpg",
+          "t": "Convoyeur à bande, détail",
+          "n": "Projet académique",
+          "url": "/realisations/galerie/"
+        },
+        {
+          "img": "projects/05-hoist-and-hook-components/images/hook-block-render-02.jpg",
+          "t": "Moufle à crochet",
+          "n": "Projet de fin d'études, 2017",
+          "url": "/realisations/ponts-roulants-atelier/"
+        },
+        {
+          "img": "projects/03-double-girder-overhead-crane/images/render-02.jpg",
+          "t": "Pont roulant bipoutre",
+          "n": "Projet de fin d'études, 2017",
+          "url": "/realisations/ponts-roulants-atelier/"
+        }
+      ]
+    },
+    "band": {
+      "label": "Domaines d'intervention",
+      "pause": "Mettre le bandeau en pause",
+      "play": "Relancer le bandeau",
+      "items": [
+        "Conception mécanique",
+        "Capteurs de température",
+        "Industrialisation",
+        "Levage et manutention",
+        "ATEX · IECEx · CE",
+        "Essais et métrologie",
+        "Qualité ISO 9001"
+      ]
+    }
+  },
+  "en": {
+    "ui": {
+      "label": "Portrait and project images",
+      "prev": "Previous image",
+      "next": "Next image",
+      "pause": "Pause",
+      "play": "Play slideshow"
+    },
+    "portrait": "Mechanical engineer",
+    "video": {
+      "src": "/projects/01-industrial-workshop-overhead-cranes/videos/simulation.mp4",
+      "poster": "/projects/01-industrial-workshop-overhead-cranes/images/3d-layout.jpg",
+      "t": "Workshop overhead cranes, simulation",
+      "n": "Final-year project, 2017",
+      "url": "/en/case-studies/workshop-overhead-cranes/"
+    },
+    "slides": [
+      {
+        "img": "projects/03-double-girder-overhead-crane/images/render-01.jpg",
+        "t": "Double-girder overhead crane",
+        "n": "Final-year project, 2017",
+        "url": "/en/case-studies/workshop-overhead-cranes/"
+      },
+      {
+        "img": "projects/04-single-girder-overhead-crane/images/end-carriage-detail.jpg",
+        "t": "Single-girder overhead crane",
+        "n": "Final-year project, 2017",
+        "url": "/en/case-studies/workshop-overhead-cranes/"
+      },
+      {
+        "img": "projects/07-belt-conveyor/images/overview.jpg",
+        "t": "Belt conveyor",
+        "n": "Academic project",
+        "url": "/en/case-studies/gallery/"
+      }
+    ],
+    "strip": {
+      "label": "In pictures",
+      "h2": "3D models <em>and renders</em>",
+      "all": "View the gallery",
+      "allUrl": "/en/case-studies/gallery/",
+      "items": [
+        {
+          "img": "projects/01-industrial-workshop-overhead-cranes/images/3d-layout.jpg",
+          "t": "3D workshop layout",
+          "n": "Final-year project, 2017",
+          "url": "/en/case-studies/workshop-overhead-cranes/"
+        },
+        {
+          "img": "projects/05-hoist-and-hook-components/images/hoist-gear-unit-render.jpg",
+          "t": "Hoist gear unit",
+          "n": "Final-year project, 2017",
+          "url": "/en/case-studies/workshop-overhead-cranes/"
+        },
+        {
+          "img": "projects/02-mobile-lifting-device/images/view-01.jpg",
+          "t": "Mobile lifting device",
+          "n": "Academic project",
+          "url": "/en/case-studies/gallery/"
+        },
+        {
+          "img": "projects/06-dump-truck/images/tipping-body-raised.jpg",
+          "t": "Dump truck",
+          "n": "Academic project",
+          "url": "/en/case-studies/gallery/"
+        },
+        {
+          "img": "projects/07-belt-conveyor/images/detail-view.jpg",
+          "t": "Belt conveyor, detail",
+          "n": "Academic project",
+          "url": "/en/case-studies/gallery/"
+        },
+        {
+          "img": "projects/05-hoist-and-hook-components/images/hook-block-render-02.jpg",
+          "t": "Hook block",
+          "n": "Final-year project, 2017",
+          "url": "/en/case-studies/workshop-overhead-cranes/"
+        },
+        {
+          "img": "projects/03-double-girder-overhead-crane/images/render-02.jpg",
+          "t": "Double-girder overhead crane",
+          "n": "Final-year project, 2017",
+          "url": "/en/case-studies/workshop-overhead-cranes/"
+        }
+      ]
+    },
+    "band": {
+      "label": "Areas of work",
+      "pause": "Pause the banner",
+      "play": "Restart the banner",
+      "items": [
+        "Mechanical design",
+        "Temperature sensors",
+        "Industrialisation",
+        "Lifting and handling",
+        "ATEX · IECEx · CE",
+        "Testing and metrology",
+        "ISO 9001 quality"
+      ]
+    }
+  }
+}

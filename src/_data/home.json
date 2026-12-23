@@ -28,8 +28,8 @@
     ],
     "cycle": {
       "label": "Périmètre",
-      "h2": "Ce que j'ai pris en charge, étape par étape",
-      "note": "Les étapes en bleu sont détaillées dans une étude de cas.",
+      "h2": "Ce que j'ai pris en charge, <em>étape par étape</em>",
+      "note": "Les étapes marquées d'un point plein sont détaillées dans une étude de cas.",
       "dim": "cycle de vie complet du produit industriel",
       "steps": [
         ["Besoin", "Versions sur mesure pour clients industriels", false],
@@ -44,7 +44,7 @@
     },
     "cases": {
       "label": "Réalisations",
-      "h2": "Quelques projets",
+      "h2": "Quelques <em>projets</em>",
       "all": "Voir toutes les réalisations",
       "allUrl": "/realisations/",
       "read": "Lire l'étude de cas",
@@ -66,7 +66,7 @@
     },
     "career": {
       "label": "Parcours",
-      "h2": "Expérience et formation",
+      "h2": "Expérience <em>et formation</em>",
       "jobsHead": ["Période", "Poste", "Entreprise"],
       "jobs": [
         ["2026 →", "Ingénieur consultant indépendant", "MIDZ Engineering"],
@@ -88,7 +88,7 @@
     },
     "contact": {
       "label": "Contact",
-      "h2": "Vous avez un produit à développer, une ligne à améliorer ou un dossier de conformité à monter ?",
+      "h2": "Vous avez <em>un produit à développer</em>, une ligne à améliorer ou un dossier de conformité à monter ?",
       "go": "Écrire un message", "goUrl": "/contact/",
       "dl": [["Email", "email"], ["LinkedIn", "linkedin"], ["Bureau d'études", "midz"], ["CV", "cv"], ["Zone", "France · Luxembourg · Belgique · Allemagne · Suisse · Canada"]],
       "cvText": "Télécharger (PDF)"
@@ -123,8 +123,8 @@
     ],
     "cycle": {
       "label": "Scope",
-      "h2": "What I have handled, stage by stage",
-      "note": "Stages in blue are covered by a case study.",
+      "h2": "What I have handled, <em>stage by stage</em>",
+      "note": "Stages with a solid dot are covered by a case study.",
       "dim": "full life cycle of an industrial product",
       "steps": [
         ["Requirement", "Custom versions for industrial customers", false],
@@ -139,7 +139,7 @@
     },
     "cases": {
       "label": "Case studies",
-      "h2": "Selected projects",
+      "h2": "Selected <em>projects</em>",
       "all": "See all case studies",
       "allUrl": "/en/case-studies/",
       "read": "Read the case study",
@@ -161,7 +161,7 @@
     },
     "career": {
       "label": "Career",
-      "h2": "Experience and education",
+      "h2": "Experience <em>and education</em>",
       "jobsHead": ["Period", "Position", "Company"],
       "jobs": [
         ["2026 →", "Independent engineering consultant", "MIDZ Engineering"],
@@ -183,7 +183,7 @@
     },
     "contact": {
       "label": "Contact",
-      "h2": "Do you have a product to develop, a line to improve or a compliance file to prepare?",
+      "h2": "Do you have <em>a product to develop</em>, a line to improve or a compliance file to prepare?",
       "go": "Send a message", "goUrl": "/en/contact/",
       "dl": [["Email", "email"], ["LinkedIn", "linkedin"], ["Design office", "midz"], ["Resume", "cv"], ["Area", "France · Luxembourg · Belgium · Germany · Switzerland · Canada"]],
       "cvText": "Download (PDF)"

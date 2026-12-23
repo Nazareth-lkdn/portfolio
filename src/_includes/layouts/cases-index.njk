@@ -11,7 +11,7 @@ layout: layouts/page.njk
  <div class="grid3">
  {%- for c in cases.items %}
   <article data-tags="{{ c.tags }}"{% if loop.first %} id="loreme"{% endif %}>
-   <div class="m{% if not c.images.length %} m-txt{% endif %}">{% if c.images.length %}{% image c.images[0][0], c.images[0][1 if L == "fr" else 2], "(max-width: 1000px) 100vw, 420px" %}{% else %}<span>{{ c[L].res }}</span>{% endif %}</div>
+   <div class="m{% if not c.images.length %} m-txt{% endif %}">{% if c.images.length %}{% image c.images[0][0], c.images[0][1 if L == "fr" else 2], "(max-width: 1000px) 100vw, 420px" %}{% else %}<span>{{ c[L].res }}</span>{% endif %}{% if c.id == "ponts" %}<a class="vid-tag" href="#videos">▶ {{ '2 vidéos' if L == 'fr' else '2 videos' }}</a>{% endif %}</div>
    <div class="t"><span class="ref"><span class="kind {{ c.kind }}">{{ lb.kinds[c.kind] }}</span> · {{ c.org }}</span>
     <h2><a href="{{ base }}{{ c.slug[L] }}/">{{ c[L].title }}</a></h2><p>{{ c[L].summary }}</p>{% if c.images.length %}<p class="res">{{ c[L].res }}</p>{% endif %}</div>
   </article>
@@ -23,6 +23,15 @@ layout: layouts/page.njk
     <h2><a href="{{ galleryUrl }}#{{ a.id }}">{{ a[L] }}</a></h2><p>{{ 'Modélisation et rendus 3D sous SOLIDWORKS et Fusion 360.' if L == 'fr' else '3D modelling and renders in SOLIDWORKS and Fusion 360.' }}</p><p class="res">{{ a.images.length }} {{ 'vues' if L == 'fr' else 'views' }}</p></div>
   </article>
  {%- endfor %}
+ </div>
+ <div class="vids" id="videos">
+  <h2>{{ 'Vidéos des ponts roulants' if L == 'fr' else 'Overhead crane videos' }}</h2>
+  <p>{{ "Projet de fin d'études chez HEAVYMAT, 2017." if L == 'fr' else 'Final-year project at HEAVYMAT, 2017.' }}</p>
+  <div class="vids-g">
+  {%- for c in cases.items %}{% for im in c.images %}{% if im[0].endsWith(".mp4") %}{% set cap = im[1] if L == "fr" else im[2] %}
+   <figure><video controls playsinline preload="metadata" src="/{{ im[0] }}#t=2" aria-label="{{ cap }}"></video><figcaption>{{ cap }}</figcaption></figure>
+  {%- endif %}{% endfor %}{% endfor %}
+  </div>
  </div>
  <p class="more mt24"><a class="ref" href="{{ galleryUrl }}">{{ 'Galerie technique complète' if L == 'fr' else 'Full technical gallery' }}</a></p>
 </section>

@@ -131,3 +131,62 @@
   if (mq.addEventListener) mq.addEventListener("change", paint);
   paint();
 })();
+
+/* Carrousels : défilement natif, le script ajoute boutons et lecture automatique */
+(function () {
+  var calm = window.matchMedia("(prefers-reduced-motion: reduce)");
+  document.querySelectorAll("[data-carousel]").forEach(function (c) {
+    var track = c.querySelector(".car-track"), items = Array.prototype.slice.call(track.children), ui = c.querySelector(".car-ui");
+    var pauseBtn = c.querySelector(".car-pause"), auto = c.dataset.carousel === "auto";
+    var playing = auto && !calm.matches, held = false, visible = false, timer = null, cur = 0;
+    ui.hidden = false;
+    function left(i) { return items[i].offsetLeft - items[0].offsetLeft; }
+    function nearest() {
+      var best = 0;
+      items.forEach(function (it, i) { if (Math.abs(left(i) - track.scrollLeft) < Math.abs(left(best) - track.scrollLeft)) best = i; });
+      return best;
+    }
+    function go(d) {
+      var end = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4, i = nearest() + d;
+      if (d > 0 && end) i = 0;
+      if (i < 0) i = items.length - 1;
+      if (i >= items.length) i = 0;
+      track.scrollTo({ left: left(i), behavior: calm.matches ? "auto" : "smooth" });
+    }
+    function sync() {
+      clearTimeout(timer);
+      items.forEach(function (it, i) {
+        var v = it.querySelector("video");
+        if (!v) return;
+        if (i === cur && playing && visible) { var p = v.play(); if (p && p.catch) p.catch(function () {}); } else v.pause();
+      });
+      if (playing && visible && !held) timer = setTimeout(function () { go(1); sync(); }, items[cur].querySelector("video") ? 9000 : 5000);
+    }
+    var t;
+    track.addEventListener("scroll", function () { clearTimeout(t); t = setTimeout(function () { cur = nearest(); sync(); }, 120); }, { passive: true });
+    c.querySelector(".car-prev").addEventListener("click", function () { go(-1); });
+    c.querySelector(".car-next").addEventListener("click", function () { go(1); });
+    if (!auto) return;
+    function paint() { pauseBtn.classList.toggle("off", !playing); pauseBtn.setAttribute("aria-label", playing ? pauseBtn.dataset.pause : pauseBtn.dataset.play); }
+    pauseBtn.addEventListener("click", function () { playing = !playing; paint(); sync(); });
+    c.addEventListener("mouseenter", function () { held = true; sync(); });
+    c.addEventListener("mouseleave", function () { held = false; sync(); });
+    track.addEventListener("focus", function () { held = true; sync(); });
+    track.addEventListener("blur", function () { held = false; sync(); });
+    new IntersectionObserver(function (e) { visible = e[0].isIntersecting; sync(); }, { threshold: 0.4 }).observe(c);
+    paint();
+  });
+})();
+
+/* Bandeau défilant : bouton pause */
+(function () {
+  document.querySelectorAll(".band").forEach(function (b) {
+    var btn = b.querySelector(".band-btn");
+    btn.hidden = false;
+    btn.addEventListener("click", function () {
+      var off = b.classList.toggle("off");
+      btn.classList.toggle("off", off);
+      btn.setAttribute("aria-label", off ? btn.dataset.play : btn.dataset.pause);
+    });
+  });
+})();

@@ -5,7 +5,7 @@ layout: layouts/base.njk
 <div class="hero">
  <div class="l">
   <p class="lbl">{{ h.kicker }}</p>
-  <h1>{{ h.h1 }}</h1>
+  <h1><em>Nazareth</em> <span>MIDZRATO</span></h1>
   <p class="pos">{{ h.role }}<span>{{ h.roleFr }}</span></p>
   <p class="d">{{ h.lead }}</p>
   <div class="btns">
@@ -14,10 +14,18 @@ layout: layouts/base.njk
   {%- endfor %}
   </div>
  </div>
+ {%- set s = slides[lang] %}
  <div class="r">
-  <div class="draw portrait">
-   {% image "assets/img/photo-nazareth-midzrato.jpg", h.photoAlt, "(max-width: 1000px) 100vw, 640px", "", true %}
-  </div>
+  <section class="car car-hero" data-carousel="auto" aria-label="{{ s.ui.label }}">
+   <div class="car-track" tabindex="0">
+    <figure>{% image "assets/img/photo-nazareth-midzrato.jpg", h.photoAlt, "(max-width: 1000px) 100vw, 640px", "", true %}<figcaption><b>Nazareth MIDZRATO</b><span>{{ s.portrait }}</span></figcaption></figure>
+    <figure class="fit"><video muted loop playsinline preload="none" poster="{{ s.video.poster }}" src="{{ s.video.src }}" aria-label="{{ s.video.t }}"></video><figcaption><a href="{{ s.video.url }}">{{ s.video.t }}</a><span>{{ s.video.n }}</span></figcaption></figure>
+   {%- for i in s.slides %}
+    <figure class="fit">{% image i.img, i.t, "(max-width: 1000px) 100vw, 640px" %}<figcaption><a href="{{ i.url }}">{{ i.t }}</a><span>{{ i.n }}</span></figcaption></figure>
+   {%- endfor %}
+   </div>
+   <div class="car-ui" hidden><button type="button" class="car-prev" aria-label="{{ s.ui.prev }}">←</button><button type="button" class="car-pause" aria-label="{{ s.ui.pause }}" data-pause="{{ s.ui.pause }}" data-play="{{ s.ui.play }}"></button><button type="button" class="car-next" aria-label="{{ s.ui.next }}">→</button></div>
+  </section>
  </div>
 </div>
 
@@ -27,17 +35,26 @@ layout: layouts/base.njk
 {%- endfor %}
 </section>
 
-<section class="blk" aria-labelledby="cycle-h">
- <div class="bh"><div><p class="lbl">{{ h.cycle.label }}</p><h2 id="cycle-h">{{ h.cycle.h2 }}</h2></div><p class="note">{{ h.cycle.note }}</p></div>
+<div class="band" role="group" aria-label="{{ s.band.label }}">
+ <div class="band-run">
+  {%- for k in [0, 1] %}
+  <ul{% if k %} aria-hidden="true"{% endif %}>{% for b in s.band.items %}<li>{{ b }}</li>{% endfor %}</ul>
+  {%- endfor %}
+ </div>
+ <button type="button" class="band-btn car-pause" hidden aria-label="{{ s.band.pause }}" data-pause="{{ s.band.pause }}" data-play="{{ s.band.play }}"></button>
+</div>
+
+<section class="blk night" aria-labelledby="cycle-h">
+ <div class="bh"><div><p class="lbl">{{ h.cycle.label }}</p><h2 id="cycle-h">{{ h.cycle.h2 | safe }}</h2></div><p class="note">{{ h.cycle.note }}</p></div>
  <div class="cyc"><ol>
  {%- for s in h.cycle.steps %}
   <li{% if s[2] %} class="k"{% endif %}><h3>{{ s[0] }}</h3><p>{{ s[1] }}</p></li>
  {%- endfor %}
- </ol>
+ </ol></div>
 </section>
 
 <section class="blk" aria-labelledby="cases-h">
- <div class="bh"><div><p class="lbl">{{ h.cases.label }}</p><h2 id="cases-h">{{ h.cases.h2 }}</h2></div><a class="ref" href="{{ h.cases.allUrl }}">{{ h.cases.all }}</a></div>
+ <div class="bh"><div><p class="lbl">{{ h.cases.label }}</p><h2 id="cases-h">{{ h.cases.h2 | safe }}</h2></div><a class="ref" href="{{ h.cases.allUrl }}">{{ h.cases.all }}</a></div>
  {%- set f = h.cases.feat %}
  <article class="feat">
   <div class="m">{% image f.img, f.alt, "(max-width: 1000px) 100vw, 760px" %}</div>
@@ -52,8 +69,20 @@ layout: layouts/base.njk
  </div>
 </section>
 
+<section class="blk strip" aria-labelledby="strip-h">
+ <div class="bh"><div><p class="lbl">{{ s.strip.label }}</p><h2 id="strip-h">{{ s.strip.h2 | safe }}</h2></div><a class="ref" href="{{ s.strip.allUrl }}">{{ s.strip.all }}</a></div>
+ <div class="car car-strip" data-carousel="manual">
+  <div class="car-track" tabindex="0" role="group" aria-labelledby="strip-h">
+  {%- for i in s.strip.items %}
+   <figure>{% image i.img, i.t, "(max-width: 1000px) 75vw, 380px" %}<figcaption><a href="{{ i.url }}">{{ i.t }}</a><span>{{ i.n }}</span></figcaption></figure>
+  {%- endfor %}
+  </div>
+  <div class="car-ui" hidden><button type="button" class="car-prev" aria-label="{{ s.ui.prev }}">←</button><button type="button" class="car-next" aria-label="{{ s.ui.next }}">→</button></div>
+ </div>
+</section>
+
 <section class="blk" aria-labelledby="career-h">
- <div class="bh"><div><p class="lbl">{{ h.career.label }}</p><h2 id="career-h">{{ h.career.h2 }}</h2></div></div>
+ <div class="bh"><div><p class="lbl">{{ h.career.label }}</p><h2 id="career-h">{{ h.career.h2 | safe }}</h2></div></div>
  <div class="two">
   <div>
    <table><thead><tr><th scope="col">{{ h.career.jobsHead[0] }}</th><th scope="col">{{ h.career.jobsHead[1] }}</th><th scope="col" class="hide-m">{{ h.career.jobsHead[2] }}</th></tr></thead><tbody>
@@ -75,7 +104,7 @@ layout: layouts/base.njk
 </section>
 
 <section class="contact" aria-labelledby="contact-h">
- <div><p class="lbl">{{ h.contact.label }}</p><h2 id="contact-h">{{ h.contact.h2 }}</h2><a class="go" href="{{ h.contact.goUrl }}">{{ h.contact.go }}</a></div>
+ <div><p class="lbl">{{ h.contact.label }}</p><h2 id="contact-h">{{ h.contact.h2 | safe }}</h2><a class="go" href="{{ h.contact.goUrl }}">{{ h.contact.go }}</a></div>
  <div><dl>
  {%- for d in h.contact.dl %}
   <dt>{{ d[0] }}</dt><dd>
