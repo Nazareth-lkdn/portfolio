@@ -428,7 +428,7 @@ a.go{font-weight:600;color:var(--blue)}
   .jobs ul{margin-top:4px}.jobs ul li{margin:1px 0}
   .docs>li{padding:4px 0!important}
   .cv-page .docs{display:grid;grid-template-columns:1fr 1fr;column-gap:22px}
-  .cv-page .docs>li{grid-template-columns:44px 1fr!important}
+  .cv-page .docs>li{grid-template-columns:62px 1fr!important;column-gap:12px}
   .cv-id{margin-bottom:10px!important}.spec dt,.spec dd{padding:3px 0!important}
   a{text-decoration:none}
 }
