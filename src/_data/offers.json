@@ -1,0 +1,20 @@
+{
+  "links": {
+    "fr": { "home": "https://www.midzengineering.com/", "quote": "https://www.midzengineering.com/projet-industriel", "call": "https://www.midzengineering.com/appointment/echange-technique-30-minutes-5" },
+    "en": { "home": "https://www.midzengineering.com/en", "quote": "https://www.midzengineering.com/en/projet-industriel", "call": "https://www.midzengineering.com/en/appointment/echange-technique-30-minutes-5" }
+  },
+  "design":     { "name": "DESIGN",     "fr": { "t": "Conception mécanique",     "url": "https://www.midzengineering.com/design" },     "en": { "t": "Mechanical design",      "url": "https://www.midzengineering.com/en/design" } },
+  "indus":      { "name": "INDUS",      "fr": { "t": "Industrialisation",        "url": "https://www.midzengineering.com/indus" },      "en": { "t": "Industrialisation",      "url": "https://www.midzengineering.com/en/indus" } },
+  "support":    { "name": "SUPPORT",    "fr": { "t": "Assistance technique",     "url": "https://www.midzengineering.com/support" },    "en": { "t": "Technical assistance",   "url": "https://www.midzengineering.com/en/support" } },
+  "digit":      { "name": "DIGIT",      "fr": { "t": "Digitalisation des produits", "url": "https://www.midzengineering.com/digit" },   "en": { "t": "Product digitalisation", "url": "https://www.midzengineering.com/en/digit" } },
+  "compliance": { "name": "COMPLIANCE", "fr": { "t": "Ingénierie de conformité", "url": "https://www.midzengineering.com/compliance" }, "en": { "t": "Compliance engineering", "url": "https://www.midzengineering.com/en/compliance" } },
+  "order": ["design", "indus", "support", "digit", "compliance"],
+  "ui": {
+    "fr": { "see": "Offre MIDZ Engineering", "quote": "Demander un devis", "call": "Réserver un échange technique", "discover": "Découvrir MIDZ Engineering", "talk": "Discutons de votre projet", "hire": "Confier une mission", "modesT": "Trois façons de travailler ensemble",
+      "bill": "Les prestations d'ingénierie sont contractualisées et facturées par MIDZ ENTREPRISES (SASU).",
+      "modes": [["Prestation ponctuelle à l'heure", "Un avis technique, une reprise de plan, une question de mesure : un besoin court et bien délimité."], ["Projet au forfait", "Un périmètre, des livrables et un délai fixés dans le devis avant de commencer."], ["Renfort technique récurrent", "Un volume de temps régulier pour appuyer votre bureau d'études, à distance ou sur site."]] },
+    "en": { "see": "MIDZ Engineering service", "quote": "Request a quote", "call": "Book a technical call", "discover": "Discover MIDZ Engineering", "talk": "Let's discuss your project", "hire": "Assign a project", "modesT": "Three ways to work together",
+      "bill": "Engineering services are contracted and invoiced by MIDZ ENTREPRISES (SASU, France).",
+      "modes": [["Hourly support", "A technical opinion, a drawing update, a measurement question: a short, well-defined need."], ["Fixed-price project", "Scope, deliverables and lead time set out in the quote before work starts."], ["Recurring engineering support", "A regular amount of time to back up your design office, remotely or on site."]] }
+  }
+}

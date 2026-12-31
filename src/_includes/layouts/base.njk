@@ -48,12 +48,12 @@
     <li><a href="{{ item.url }}"{% if item.key == section %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
    {%- endfor %}
     <li class="m-only"><a href="{{ site.cv[lang] }}">{{ t.cv }} (PDF)</a></li>
-    <li class="m-only"><a href="{{ t.contactUrl }}">{{ t.contact }}</a></li>
+    <li class="m-only"><a href="{{ t.contactUrl }}">{{ t.hire }}</a></li>
     <li class="m-only"><a href="{{ otherUrl }}" hreflang="{{ other }}" lang="{{ other }}">{{ t.otherLangName }}</a></li>
    </ul>
   </nav>
-  <span class="lng"><a href="{{ site.cv[lang] }}">{{ t.cv }}</a><a href="{{ otherUrl }}" hreflang="{{ other }}" lang="{{ other }}" title="{{ t.otherLangName }}">{{ t.otherLang }}</a><button class="theme" type="button" id="theme" aria-pressed="false" aria-label="{{ t.theme }}" title="{{ t.theme }}">☾</button></span>
-  <a class="cta" href="{{ t.contactUrl }}">{{ t.contact }}</a>
+  <span class="lng"><a href="{{ site.cvs[lang][0].url }}">{{ t.cv }}</a><a href="{{ otherUrl }}" hreflang="{{ other }}" lang="{{ other }}" title="{{ t.otherLangName }}">{{ t.otherLang }}</a><button class="theme" type="button" id="theme" aria-pressed="false" aria-label="{{ t.theme }}" title="{{ t.theme }}">☾</button></span>
+  <a class="cta" href="{{ t.contactUrl }}">{{ t.hire }}</a>
   <button class="menu" type="button" aria-controls="nav" aria-expanded="false" data-open="{{ t.menu }}" data-close="{{ t.close }}">{{ t.menu }}</button>
  </div>
 </header>
@@ -62,7 +62,7 @@
 </main>
 <footer class="foot">
  <span>© {{ "" | year }} {{ site.name }}</span>
- <span><a href="{{ t.engagementUrl }}">{{ t.engagement }}</a> · <a href="{{ t.legalUrl }}">{{ t.legal }}</a> · <a href="https://www.midzengineering.com/" rel="noopener noreferrer">MIDZ Engineering</a> · <a href="{{ site.linkedin }}" rel="noopener noreferrer">LinkedIn</a></span>
+ <span><a href="{{ t.engagementUrl }}">{{ t.engagement }}</a> · <a href="{{ t.legalUrl }}">{{ t.legal }}</a> · <a href="{{ offers.links[lang].home }}" rel="noopener noreferrer">MIDZ Engineering</a> · <a href="{{ site.linkedin }}" rel="noopener noreferrer">LinkedIn</a></span>
 </footer>
 </div>
 <script src="/assets/js/site.js" defer></script>

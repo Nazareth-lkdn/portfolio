@@ -1,7 +1,7 @@
 ---
 layout: layouts/base.njk
 ---
-{%- set h = home[lang] -%}
+{%- set h = home[lang] -%}{%- set ou = offers.ui[lang] -%}{%- set ol = offers.links[lang] -%}
 <div class="hero">
  <div class="l">
   <p class="lbl">{{ h.kicker }}</p>
@@ -9,9 +9,9 @@ layout: layouts/base.njk
   <p class="pos">{{ h.role }}<span>{{ h.roleFr }}</span></p>
   <p class="d">{{ h.lead }}</p>
   <div class="btns">
-  {%- for c in h.ctas %}
-   <a{% if c.primary %} class="p"{% endif %} href="{{ c.url }}">{{ c.label }}</a>
-  {%- endfor %}
+   <a class="p" href="{{ h.contact.goUrl }}">{{ ou.hire }}</a>
+   <a href="{{ site.cv[lang] }}">{{ h.cvLabel }}</a>
+   <a href="{{ ol.call }}" rel="noopener noreferrer">{{ ou.call }}</a>
   </div>
  </div>
  {%- set s = slides[lang] %}
@@ -44,25 +44,19 @@ layout: layouts/base.njk
  <button type="button" class="band-btn car-pause" hidden aria-label="{{ s.band.pause }}" data-pause="{{ s.band.pause }}" data-play="{{ s.band.play }}"></button>
 </div>
 
-<section class="blk night" aria-labelledby="cycle-h">
- <div class="bh"><div><p class="lbl">{{ h.cycle.label }}</p><h2 id="cycle-h">{{ h.cycle.h2 | safe }}</h2></div><p class="note">{{ h.cycle.note }}</p></div>
- <div class="cyc"><ol>
- {%- for s in h.cycle.steps %}
-  <li{% if s[2] %} class="k"{% endif %}><h3>{{ s[0] }}</h3><p>{{ s[1] }}</p></li>
+<section class="blk night" aria-labelledby="skills-h">
+ <div class="bh"><div><p class="lbl">{{ h.skills.label }}</p><h2 id="skills-h">{{ h.skills.h2 | safe }}</h2></div><p class="note">{{ h.skills.note }}</p></div>
+ <ul class="exp">
+ {%- for p in pillars[lang] %}
+  <li><h3>{{ p.t }}</h3><p>{{ p.s }}</p><p class="to">{% for o in p.o %}<a href="{{ offers[o][lang].url }}" rel="noopener noreferrer" aria-label="{{ ou.see }} {{ offers[o].name }}">{{ offers[o].name }}</a>{% endfor %}</p></li>
  {%- endfor %}
- </ol></div>
+  <li class="all"><a href="{{ h.skills.moreUrl }}">{{ h.skills.more }}</a></li>
+ </ul>
 </section>
 
 <section class="blk" aria-labelledby="cases-h">
  <div class="bh"><div><p class="lbl">{{ h.cases.label }}</p><h2 id="cases-h">{{ h.cases.h2 | safe }}</h2></div><a class="ref" href="{{ h.cases.allUrl }}">{{ h.cases.all }}</a></div>
- {%- set f = h.cases.feat %}
- <article class="feat">
-  <div class="m">{% image f.img, f.alt, "(max-width: 1000px) 100vw, 760px" %}</div>
-  <div class="t"><span class="ref">{{ f.tag }}</span><h3>{{ f.h3 }}</h3><p>{{ f.p }}</p>
-   <dl>{% for d in f.dl %}<dt>{{ d[0] }}</dt><dd>{{ d[1] }}</dd>{% endfor %}</dl>
-   <a href="{{ f.url }}">{{ h.cases.read }}</a></div>
- </article>
- <div class="cases">
+ <div class="cases c4">
  {%- for c in h.cases.items %}
   <article><div class="m m-txt"><span>{{ c.res }}</span></div><div class="t"><span class="ref">{{ c.ref }}</span><h3><a href="{{ c.url }}">{{ c.h3 }}</a></h3><p>{{ c.p }}</p></div></article>
  {%- endfor %}
@@ -70,7 +64,14 @@ layout: layouts/base.njk
 </section>
 
 <section class="blk strip" aria-labelledby="strip-h">
- <div class="bh"><div><p class="lbl">{{ s.strip.label }}</p><h2 id="strip-h">{{ s.strip.h2 | safe }}</h2></div><a class="ref" href="{{ s.strip.allUrl }}">{{ s.strip.all }}</a></div>
+ {%- set f = h.cad.feat %}
+ <div class="bh"><div><p class="lbl">{{ h.cad.label }}</p><h2 id="strip-h">{{ h.cad.h2 | safe }}</h2></div><a class="ref" href="{{ h.cad.allUrl }}">{{ h.cad.all }}</a></div>
+ <article class="feat">
+  <div class="m">{% image f.img, f.alt, "(max-width: 1000px) 100vw, 760px" %}</div>
+  <div class="t"><span class="ref">{{ f.tag }}</span><h3>{{ f.h3 }}</h3><p>{{ f.p }}</p>
+   <dl>{% for d in f.dl %}<dt>{{ d[0] }}</dt><dd>{{ d[1] }}</dd>{% endfor %}</dl>
+   <a href="{{ f.url }}">{{ h.cases.read }}</a></div>
+ </article>
  <div class="car car-strip" data-carousel="manual">
   <div class="car-track" tabindex="0" role="group" aria-labelledby="strip-h">
   {%- for i in s.strip.items %}
@@ -81,10 +82,20 @@ layout: layouts/base.njk
  </div>
 </section>
 
-<section class="blk" aria-labelledby="career-h">
- <div class="bh"><div><p class="lbl">{{ h.career.label }}</p><h2 id="career-h">{{ h.career.h2 | safe }}</h2></div></div>
+<section class="blk" aria-labelledby="tools-h">
+ <div class="bh"><div><p class="lbl">{{ h.tools.label }}</p><h2 id="tools-h">{{ h.tools.h2 | safe }}</h2></div></div>
+ <div class="tools">
+  <ul class="soft">{% for t in h.tools.soft %}<li><b>{{ t[0] }}</b><span>{{ t[1] }}</span></li>{% endfor %}</ul>
+  {%- for l in h.tools.lists %}
+  <div><h3>{{ l[0] }}</h3><ul>{% for t in l[1] %}<li>{{ t }}</li>{% endfor %}</ul></div>
+  {%- endfor %}
+ </div>
+</section>
+
+<section class="blk" aria-label="{{ h.career.label }}, {{ h.career.eduLabel }}">
  <div class="two">
   <div>
+   <p class="lbl">{{ h.career.label }}</p><h2 class="h2s">{{ h.career.h2 }}</h2>
    <table><thead><tr><th scope="col">{{ h.career.jobsHead[0] }}</th><th scope="col">{{ h.career.jobsHead[1] }}</th><th scope="col" class="hide-m">{{ h.career.jobsHead[2] }}</th></tr></thead><tbody>
    {%- for j in h.career.jobs %}
     <tr><td>{{ j[0] }}</td><td><b>{{ j[1] }}</b><span class="m-only"> — {{ j[2] }}</span></td><td class="hide-m">{{ j[2] }}</td></tr>
@@ -93,6 +104,7 @@ layout: layouts/base.njk
    <p class="more"><a class="ref" href="{{ h.career.moreUrl }}">{{ h.career.more }}</a></p>
   </div>
   <div>
+   <p class="lbl">{{ h.career.eduLabel }}</p><h2 class="h2s">{{ h.career.eduH2 }}</h2>
    <table><thead><tr><th scope="col">{{ h.career.eduHead[0] }}</th><th scope="col">{{ h.career.eduHead[1] }}</th></tr></thead><tbody>
    {%- for e in h.career.edu %}
     <tr><td>{{ e[0] }}</td><td><b>{{ e[1] }}</b> — {{ e[2] }}</td></tr>
@@ -103,16 +115,34 @@ layout: layouts/base.njk
  </div>
 </section>
 
+<section class="blk" aria-labelledby="biz-h">
+ <div class="bh"><div><p class="lbl">{{ h.biz.label }}</p><h2 id="biz-h">{{ h.biz.h2 | safe }}</h2></div><a class="ref" href="{{ h.biz.moreUrl }}">{{ h.biz.more }}</a></div>
+ {%- for a in activities | shown("main") %}
+ <div class="biz">
+  <img src="/assets/img/{{ a.logo }}" alt="{{ a[lang].name }}" loading="lazy">
+  <p class="biz-t">{{ a[lang].text }}</p>
+  {% include "partials/offers.njk" %}
+  {% include "partials/modes.njk" %}
+  {% include "partials/biz-ctas.njk" %}
+ </div>
+ {%- endfor %}
+ {%- for a in activities | shown("secondary") %}
+ <aside class="side"><p class="lbl">{{ h.biz.side }}</p><p><b>{{ a | actName(activities, lang) }}</b>, {{ a[lang].short }}. {{ a[lang].when }}. <a href="{{ a.url }}" rel="noopener noreferrer">{{ a.host }}</a></p></aside>
+ {%- endfor %}
+</section>
+
 <section class="contact" aria-labelledby="contact-h">
- <div><p class="lbl">{{ h.contact.label }}</p><h2 id="contact-h">{{ h.contact.h2 | safe }}</h2><a class="go" href="{{ h.contact.goUrl }}">{{ h.contact.go }}</a></div>
+ <div><p class="lbl">{{ h.contact.label }}</p><h2 id="contact-h">{{ h.contact.h2 | safe }}</h2><a class="go" href="{{ h.contact.goUrl }}">{{ ou.talk }}</a></div>
  <div><dl>
  {%- for d in h.contact.dl %}
   <dt>{{ d[0] }}</dt><dd>
   {%- if d[1] == "email" %}<a href="mailto:{{ site.email }}">{{ site.email }}</a>
+  {%- elif d[1] == "tel" %}<a href="tel:{{ site.phoneHref }}">{{ site.phone }}</a>
   {%- elif d[1] == "linkedin" %}<a href="{{ site.linkedin }}" rel="noopener noreferrer">Nazareth MIDZRATO</a>
-  {%- elif d[1] == "midz" %}<a href="https://www.midzengineering.com/" rel="noopener noreferrer">midzengineering.com</a>
-  {%- elif d[1] == "cv" %}<a href="{{ site.cv[lang] }}">{{ h.contact.cvText }}</a>
-  {%- else %}{{ d[1] }}{% endif %}</dd>
+  {%- elif d[1] == "cv" %}{% for c in site.cvs[lang] %}<a href="{{ c.pdf }}">{{ c.label }} (PDF)</a>{% if not loop.last %}<br>{% endif %}{% endfor %}
+  {%- elif d[1] == "base" %}{{ site.base[lang] }}
+  {%- elif d[1] == "zone" %}{{ h.contact.zone }}{{ site.zone[lang] }}
+  {%- endif %}</dd>
  {%- endfor %}
  </dl></div>
 </section>

@@ -1,0 +1,9 @@
+{%- set h = home[lang] -%}
+<section class="blk night" aria-labelledby="cycle-h">
+ <div class="bh"><div><p class="lbl">{{ h.cycle.label }}</p><h2 id="cycle-h">{{ h.cycle.h2 | safe }}</h2></div><p class="note">{{ h.cycle.note }}</p></div>
+ <div class="cyc"><ol>
+ {%- for s in h.cycle.steps %}
+  <li{% if s[2] %} class="k"{% endif %}><h3>{{ s[0] }}</h3><p>{{ s[1] }}</p></li>
+ {%- endfor %}
+ </ol></div>
+</section>

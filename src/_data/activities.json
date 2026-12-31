@@ -1,0 +1,44 @@
+{
+  "_aide": "Visibilité des activités. Mettre \"visible\": true ou false puis reconstruire le site : pages, menus, liens, logos et métadonnées suivent. Voir README.md.",
+  "items": [
+    {
+      "id": "midz-engineering", "visible": true, "level": "main",
+      "logo": "logo-midz-engineering.webp", "url": "https://www.midzengineering.com/", "host": "midzengineering.com",
+      "fr": { "name": "MIDZ Engineering", "short": "bureau d'études externalisé", "when": "Depuis mai 2026",
+        "text": "Bureau d'études externalisé : conception mécanique 2D/3D, industrialisation, renfort technique, documentation produit et préparation des dossiers de conformité.",
+        "status": "Activité lancée en mai 2026, pas encore de référence client publiée. MIDZ Engineering prépare les dossiers ; les certifications sont délivrées par les organismes compétents." },
+      "en": { "name": "MIDZ Engineering", "short": "outsourced design office", "when": "Since May 2026",
+        "text": "Outsourced design office: 2D/3D mechanical design, industrialisation, engineering support, product documentation and preparation of compliance files.",
+        "status": "Business launched in May 2026, no client reference published yet. MIDZ Engineering prepares the files; certificates are issued by the competent bodies." }
+    },
+    {
+      "id": "expomaths", "visible": true, "level": "secondary", "parent": "midz-academy",
+      "logo": "logo-expomaths.png", "url": "https://expomaths.midz.fr/", "host": "expomaths.midz.fr",
+      "fr": { "name": "ExpoMaths", "short": "accompagnement en mathématiques", "when": "Épinal (Vosges) et en ligne",
+        "text": "Cours de mathématiques de la 3e à la Terminale, en petits groupes en ligne et en stages à Épinal. Programme « Lycée → Ingénieur » : 12 semaines, 5 élèves maximum. Méthode C.A.D.R.E. : Cibler, Acquérir, Décoder, Résoudre, Éprouver." },
+      "en": { "name": "ExpoMaths", "short": "mathematics tutoring", "when": "Épinal (Vosges, France) and online",
+        "text": "Maths tutoring from year 10 to year 13 (French “3e” to “Terminale”), in small online groups and intensive courses in Épinal. “High school → Engineer” programme: 12 weeks, 5 students maximum. C.A.D.R.E. method: Target, Acquire, Decode, Solve, Test." }
+    },
+    {
+      "id": "midz-sensors", "visible": false, "level": "secondary",
+      "logo": "logo-midz-sensors.png", "url": "https://midz.fr/", "host": "midz.fr",
+      "fr": { "name": "MIDZ Sensors", "short": "distribution de capteurs industriels", "when": "Depuis mai 2026",
+        "text": "Distribution de capteurs de température et de niveau, accessoires et solutions de mesure ; conseil aux industriels sur le choix, la spécification et l'intégration des capteurs." },
+      "en": { "name": "MIDZ Sensors", "short": "industrial sensor distribution", "when": "Since May 2026",
+        "text": "Distribution of temperature and level sensors, accessories and measurement solutions; advice to manufacturers on sensor selection, specification and integration." }
+    },
+    {
+      "id": "midz-academy", "visible": false, "level": "secondary",
+      "fr": { "name": "MIDZ Academy", "short": "formation", "text": "Branche formation de MIDZ ENTREPRISES." },
+      "en": { "name": "MIDZ Academy", "short": "education", "text": "Training branch of MIDZ ENTREPRISES." }
+    },
+    {
+      "id": "cadrea", "visible": false, "level": "secondary", "parent": "midz-academy",
+      "logo": "logo-cadrea.svg", "url": "https://cadrea.midz.fr/", "host": "cadrea.midz.fr",
+      "fr": { "name": "CADREA", "short": "plateforme de suivi des élèves", "when": "Plateforme en ligne",
+        "text": "« Cap sur mon autonomie » : la plateforme de suivi des élèves. Chaque élève avance sur les étapes de la méthode C.A.D.R.E. jusqu'à l'autonomie, en mathématiques et en physique-chimie." },
+      "en": { "name": "CADREA", "short": "student-tracking platform", "when": "Online platform",
+        "text": "“Heading for autonomy”: the student-tracking platform. Each student works through the C.A.D.R.E. steps towards autonomy, in maths and physics-chemistry." }
+    }
+  ]
+}

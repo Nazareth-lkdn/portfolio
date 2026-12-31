@@ -1,0 +1,6 @@
+{%- set ou = offers.ui[lang] -%}
+<div class="modes">
+ <h3>{{ ou.modesT }}</h3>
+ <ul>{% for m in ou.modes %}<li><b>{{ m[0] }}</b><span>{{ m[1] }}</span></li>{% endfor %}</ul>
+ <p class="bill">{{ ou.bill }}</p>
+</div>

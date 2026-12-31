@@ -1,22 +1,30 @@
 ---
-layout: layouts/page.njk
+layout: layouts/base.njk
 ---
-{%- set L = lang -%}
-<section class="blk cv-page">
- <p class="more cv-dl"><a class="ref" href="{{ site.cv[L] }}">{{ 'Télécharger le CV (PDF)' if L == 'fr' else 'Download the resume (PDF)' }}</a> · <a class="ref" href="{{ site.cv['en' if L == 'fr' else 'fr'] }}" hreflang="{{ 'en' if L == 'fr' else 'fr' }}">{{ 'English version (PDF)' if L == 'fr' else 'Version française (PDF)' }}</a></p>
- <dl class="spec cv-id">
-  <dt>{{ 'Contact' }}</dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a> · <a href="tel:{{ site.phoneHref }}">{{ site.phone }}</a> · <a href="{{ site.linkedin }}" rel="noopener noreferrer">linkedin.com/in/nazareth-midzrato</a></dd>
-  <dt>{{ 'Basé à' if L == 'fr' else 'Based in' }}</dt><dd>Hagondange (57), France</dd>
-  <dt>{{ 'Langues' if L == 'fr' else 'Languages' }}</dt><dd>{% for l in career.langs[L] %}{{ l[0] }} {{ l[1] }}{% if not loop.last %} · {% endif %}{% endfor %}</dd>
- </dl>
- <div class="group"><h2>{{ 'Expérience' if L == 'fr' else 'Experience' }}</h2>
- <ol class="jobs">
- {%- for j in career.jobs %}{% set d = j[L] %}
-  <li><div><time>{{ d.when }}</time></div><div><h3>{{ d.title }}</h3><p class="org">{{ d.org }}</p><ul>{% for it in d.items %}<li>{{ it }}</li>{% endfor %}</ul></div></li>
+{%- set L = lang -%}{%- set u = cv.ui[L] -%}{%- set v = cv[variant] -%}{%- set d = v[L] -%}
+{%- set me = site.cvs[L][0] if variant == "general" else site.cvs[L][1] -%}
+{%- set alt = site.cvs[L][1] if variant == "general" else site.cvs[L][0] -%}
+<article class="cvd">
+ <p class="cv-dl"><a class="p" href="{{ me.pdf }}">{{ u.dl }}</a> <span>{{ u.other }}{{ " :" if L == "fr" else ":" }} <a href="{{ alt.url }}">{{ alt.label }}</a></span></p>
+ <header>
+  <h1>Nazareth MIDZRATO</h1>
+  <p class="cv-t">{{ d.title }}</p>
+  <p class="cv-s">{{ d.sub }}</p>
+  <p class="cv-c"><a href="mailto:{{ site.email }}">{{ site.email }}</a> | <a href="tel:{{ site.phoneHref }}">{{ site.phone }}</a> | <a href="{{ site.url }}{{ '/' if L == 'fr' else '/en/' }}">nazareth.midz.fr</a> | <a href="{{ site.linkedin }}">linkedin.com/in/nazareth-midzrato-66812a145</a><br>{{ site.base[L] }}{{ ", France" if L == "fr" }}</p>
+ </header>
+ <section><h2>{{ u.profile }}</h2><p>{{ d.profile }}</p></section>
+ <section><h2>{{ u.results }}</h2><ul>{% for r in d.results %}<li>{{ r }}</li>{% endfor %}</ul></section>
+ <section><h2>{{ u.skills }}</h2>{% for s in d.skills %}<p class="sk"><b>{{ s[0] }}{{ " :" if L == "fr" else ":" }}</b> {{ s[1] }}</p>{% endfor %}</section>
+ <section><h2>{{ u.avail }}</h2><ul>{% for r in u.availT %}<li>{{ r }}</li>{% endfor %}</ul></section>
+ <section><h2>{{ u.exp }}</h2>
+ {%- for j in career.jobs %}{% set e = j[L] %}
+  <div class="job"><h3>{{ e.title }}</h3><p class="org">{{ e.org }} | <span class="nw">{{ e.when }}</span></p>
+   <ul>{% set pick = v[j.id] %}{% if pick %}{% for i in pick %}<li>{{ e.items[i] }}</li>{% endfor %}{% else %}{% for it in e.items | lines(activities) %}<li>{{ it }}</li>{% endfor %}{% endif %}</ul></div>
  {%- endfor %}
- </ol></div>
- <div class="group"><h2>{{ 'Formation' if L == 'fr' else 'Education' }}</h2>
-  <ul class="docs">{% for d in career.degrees %}<li><span class="y">{{ d[L].status }}</span><span><b>{{ d[L].title }}</b><small>{{ d[L].org }}</small></span><span></span></li>{% endfor %}</ul></div>
- <div class="group"><h2>{{ 'Certifications et formation continue' if L == 'fr' else 'Certifications and continuing education' }}</h2>
-  <ul class="docs">{% for c in career.certs %}<li><span class="y">{{ c.year }}</span><span><b>{{ c[L].title }}</b><small>{{ c[L].org }}</small></span><span></span></li>{% endfor %}</ul></div>
-</section>
+ </section>
+ <section><h2>{{ u.deg }}</h2><ul>{% for g in career.degrees %}{% if loop.index0 < 2 %}<li>{{ g[L].title }}, {{ g[L].org }}, {{ g[L].status | replace("Diplôme · ", "") | replace("Degree · ", "") }}</li>{% endif %}{% endfor %}</ul></section>
+ <section><h2>{{ u.exam }}</h2><ul>{% for c in career.certs %}{% if c.group == "exam" %}<li>{{ c[L].title }}, The Knowledge Academy, {{ c.year }}</li>{% endif %}{% endfor %}</ul></section>
+ <section><h2>{{ u.cert }}</h2><ul>{% for c in career.certs %}{% if c.group == "cert" %}<li>{{ c[L].title }}, {{ c.year }}, {{ c[L].org | replace(" · ", ", ") }}</li>{% endif %}{% endfor %}</ul></section>
+ <section><h2>{{ u.att }}</h2><ul>{% for r in u.attT %}<li>{{ r }}</li>{% endfor %}</ul></section>
+ <section><h2>{{ u.lang2 }}</h2><p>{% for l in career.langs[L] %}{{ l[0] }} {{ l[1] }}{% if not loop.last %}, {% endif %}{% endfor %}</p></section>
+</article>

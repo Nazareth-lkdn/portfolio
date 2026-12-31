@@ -10,7 +10,7 @@ layout: layouts/page.njk
    <div>
     <h2>{{ d.title }}</h2>
     <p class="org">{{ d.org }}{% if j.link %} · <a href="{{ j.link }}" rel="noopener noreferrer">{{ j.link | replace("https://","") | replace("/","") }}</a>{% endif %}</p>
-    <ul>{% for it in d.items %}<li>{{ it }}</li>{% endfor %}</ul>
+    <ul>{% for it in d.items | lines(activities) %}<li>{{ it }}</li>{% endfor %}</ul>
     {%- if d.note %}<p class="note">{{ d.note }}</p>{% endif %}
     {%- if caseLinks[j.id] %}<a class="go" href="{{ caseLinks[j.id][1] }}">{{ caseLinks[j.id][0] }}</a>{% endif %}
    </div>

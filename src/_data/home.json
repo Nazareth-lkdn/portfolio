@@ -1,36 +1,27 @@
 {
   "fr": {
-    "title": "Nazareth MIDZRATO — Ingénieur mécanique, développement de produits industriels",
-    "description": "Ingénieur mécanique, 10 ans en industrie : développement produit, industrialisation, qualité et conformité ATEX/IECEx, métrologie. Ingénieur consultant indépendant — MIDZ Engineering.",
-    "kicker": "Ingénieur mécanique · consultant indépendant",
-    "h1": "Nazareth MIDZRATO",
-    "role": "Industrial Product & Engineering Manager",
-    "roleFr": "Management technique et développement de produits industriels",
-    "lead": "J'ai passé dix ans en industrie, dont plus de six chez LOREME, fabricant d'instrumentation à Metz, où je dirigeais le bureau d'études capteurs et le laboratoire. Depuis mai 2026, je propose mes services en conception, industrialisation, qualité et métrologie sous la marque MIDZ Engineering.",
-    "ctas": [
-      { "label": "Découvrir mes réalisations", "url": "/realisations/", "primary": true },
-      { "label": "Télécharger mon CV", "url": "/docs/cv-nazareth-midzrato.pdf" },
-      { "label": "Me contacter", "url": "/contact/" }
-    ],
+    "title": "Nazareth MIDZRATO — Consultant en ingénierie industrielle, conception mécanique et management de projets",
+    "description": "Consultant indépendant en ingénierie industrielle : conception mécanique SolidWorks et Fusion 360, capteurs de température, métrologie, industrialisation, dossiers ATEX/IECEx.",
+    "kicker": "Ingénieur mécanique · consultant indépendant · Metz et Épinal",
+    "role": "Consultant en ingénierie industrielle, conception mécanique et management de projets",
+    "roleFr": "Spécialiste des capteurs de température, de l'instrumentation et de la métrologie",
+    "lead": "J'aide les industriels à concevoir, industrialiser et documenter leurs produits : pièces et ensembles mécaniques sous SolidWorks et Fusion 360, capteurs de température, dossiers de conformité. J'ai dirigé pendant six ans et demi le bureau d'études capteurs et le laboratoire d'essais de LOREME, à Metz.",
     "photoAlt": "Portrait de Nazareth MIDZRATO",
-    "cart": [
-      ["Localisation", "Hagondange (57)"], ["Spécialité", "Génie mécanique"],
-      ["Interventions", "Sur site · à distance"], ["Langues", "Français · anglais"]
-    ],
-    "figuresLabel": "Chiffres clés",
+    "cvLabel": "Télécharger mon CV consultant",
+    "figuresLabel": "Résultats industriels",
     "figures": [
-      ["10 ans", "d'expérience industrielle, 2013 → 2026"],
+      ["7 ans", "d'expérience industrielle après le diplôme (2018 – 2026)"],
       ["50+", "capteurs et variantes développés (LOREME)"],
       ["150+", "références produits gérées (LOREME)"],
+      ["80+", "fiches techniques et dossiers produits (LOREME)"],
       [">10 %", "de coûts de fabrication en moins sur une famille de capteurs"],
-      ["80+", "fiches techniques et dossiers produits"],
       ["25", "opérateurs dont j'étais le référent technique"]
     ],
+    "skills": { "label": "Domaines d'expertise", "h2": "Ce que je peux <em>prendre en charge</em>", "note": "Chaque domaine renvoie à l'offre MIDZ Engineering qui permet de commander la prestation.", "more": "Voir le détail et les preuves", "moreUrl": "/expertises/" },
     "cycle": {
       "label": "Périmètre",
-      "h2": "Ce que j'ai pris en charge, <em>étape par étape</em>",
+      "h2": "Du besoin à la documentation, <em>étape par étape</em>",
       "note": "Les étapes marquées d'un point plein sont détaillées dans une étude de cas.",
-      "dim": "cycle de vie complet du produit industriel",
       "steps": [
         ["Besoin", "Versions sur mesure pour clients industriels", false],
         ["Conception", "Ponts roulants HEAVYMAT, missions HAYS", true],
@@ -43,30 +34,45 @@
       ]
     },
     "cases": {
-      "label": "Réalisations",
-      "h2": "Quelques <em>projets</em>",
+      "label": "Réalisations professionnelles",
+      "h2": "Six ans et demi <em>chez LOREME</em>",
       "all": "Voir toutes les réalisations",
       "allUrl": "/realisations/",
       "read": "Lire l'étude de cas",
+      "items": [
+        { "ref": "Capteurs", "h3": "Gamme de capteurs de température", "p": "Thermocouples et sondes Pt100, versions sur mesure.", "res": "50+ capteurs · 150+ réf.", "url": "/realisations/gamme-capteurs-temperature/" },
+        { "ref": "Industrialisation", "h3": "Réduction des coûts de fabrication", "p": "Méthodes, prix de revient, achats et conception revus.", "res": ">10 % sur une famille", "url": "/realisations/reduction-couts-fabrication/" },
+        { "ref": "Conformité", "h3": "Conformité ATEX, IECEx et CE", "p": "Dossiers réglementaires et audits.", "res": "ISO 9001 · ATEX · IECEx", "url": "/realisations/conformite-atex-iecex/" },
+        { "ref": "Laboratoire", "h3": "Laboratoire d'essais et ISO/IEC 17025", "p": "Pilotage du laboratoire et préparation interne à l'accréditation.", "res": "Préparation ISO/IEC 17025", "url": "/realisations/laboratoire-essais-iso-17025/" }
+      ]
+    },
+    "cad": {
+      "label": "Conception mécanique et CAO",
+      "h2": "Modèles 3D, plans <em>et simulations</em>",
+      "all": "Voir la galerie", "allUrl": "/realisations/galerie/",
       "feat": {
-        "tag": "Projet de fin d'études · HEAVYMAT, 2017",
-        "call": "FIG. 01 — Plan d'ensemble · HEAVYMAT 2017",
+        "tag": "Projet de fin d'études en entreprise · HEAVYMAT, 2017",
         "img": "projects/01-industrial-workshop-overhead-cranes/images/assembly-drawing.jpg",
         "alt": "Plan d'ensemble des ponts roulants d'un atelier industriel",
         "h3": "Conception des ponts roulants d'un atelier industriel",
         "p": "Implantation de l'atelier, pont bipoutre, pont monopoutre, palan et crochet : conception complète, des calculs aux plans et à la simulation.",
-        "dl": [["Rôle", "Conception complète"], ["Outils", "SOLIDWORKS, Fusion 360"], ["Nature", "Projet de fin d'études"]],
+        "dl": [["Rôle", "Conception complète"], ["Logiciels", "SolidWorks, Fusion 360"], ["Livrables", "Modèles 3D, plan d'ensemble, simulation"]],
         "url": "/realisations/ponts-roulants-atelier/"
-      },
-      "items": [
-        { "ref": "LOREME", "ph": "Visuel LOREME à venir", "h3": "Gamme de capteurs de température", "p": "Thermocouples et sondes Pt100, versions sur mesure.", "res": "50+ capteurs · 150+ réf.", "url": "/realisations/gamme-capteurs-temperature/" },
-        { "ref": "LOREME", "ph": "Schéma des leviers de réduction des coûts", "h3": "Réduction des coûts de fabrication", "p": "Méthodes, prix de revient, achats et conception revus.", "res": ">10 % sur une famille", "url": "/realisations/reduction-couts-fabrication/" },
-        { "ref": "LOREME", "ph": "Schéma du processus ATEX / IECEx / CE", "h3": "Conformité ATEX, IECEx et CE", "p": "Dossiers réglementaires et audits.", "res": "ISO 9001 · ATEX · IECEx", "url": "/realisations/conformite-atex-iecex/" }
+      }
+    },
+    "tools": {
+      "label": "Logiciels et méthodes",
+      "h2": "Les outils <em>que j'utilise</em>",
+      "soft": [["SolidWorks", "Pièces, assemblages, mises en plan et simulations"], ["Autodesk Fusion 360", "Modélisation 3D, rendus et animations"], ["3DEXPERIENCE", "Conception 2D/3D"]],
+      "lists": [
+        ["Livrables", ["Modèles 3D et fichiers STEP", "Plans de fabrication cotés", "Nomenclatures", "Dossiers techniques de fabrication", "Fiches techniques produits"]],
+        ["Méthodes", ["DFM / DFA et conception à coût objectif", "AMDEC", "Lean et flux pièce à pièce", "Gammes de fabrication et prix de revient", "Gestion de projet prédictive et agile"]],
+        ["Référentiels", ["ATEX et IECEx", "Marquage CE", "ISO 9001", "ISO/IEC 17025"]]
       ]
     },
     "career": {
-      "label": "Parcours",
-      "h2": "Expérience <em>et formation</em>",
+      "label": "Parcours professionnel",
+      "h2": "Expérience",
       "jobsHead": ["Période", "Poste", "Entreprise"],
       "jobs": [
         ["2026 →", "Ingénieur consultant indépendant", "MIDZ Engineering"],
@@ -75,57 +81,50 @@
         ["2018", "Responsable de ligne de production", "GRUAU Lorraine"],
         ["2017", "Ingénieur Méthodes & Qualité (PFE)", "HEAVYMAT"]
       ],
+      "eduLabel": "Diplômes et qualifications", "eduH2": "Formation",
       "eduHead": ["Statut", "Formation / certification"],
       "edu": [
         ["Diplôme 2018", "MSc Génie mécanique", "ENIM"],
         ["Diplôme 2015", "Licence Génie mécanique", "ENSI Lomé"],
         ["Formation suivie", "Master 2 Management de projet", "IAE Metz"],
-        ["Examen", "ISO/IEC 17025", "Lead Auditor, Lead Implementer, Internal Auditor"],
-        ["RS", "Prendre la parole en public", "France Compétences"]
+        ["Formation avec examen", "ISO/IEC 17025", "Lead Auditor, Lead Implementer, Internal Auditor"],
+        ["Certification", "Prendre la parole en public", "Répertoire spécifique, France Compétences"]
       ],
       "more": "Parcours détaillé", "moreUrl": "/parcours/",
       "more2": "Formation et certifications", "more2Url": "/formation/"
     },
+    "biz": { "label": "Activités", "h2": "Commander une prestation <em>via MIDZ Engineering</em>", "side": "Activité secondaire", "moreUrl": "/entrepreneuriat/", "more": "Mes activités" },
     "contact": {
-      "label": "Contact",
-      "h2": "Vous avez <em>un produit à développer</em>, une ligne à améliorer ou un dossier de conformité à monter ?",
-      "go": "Écrire un message", "goUrl": "/contact/",
-      "dl": [["Email", "email"], ["LinkedIn", "linkedin"], ["Bureau d'études", "midz"], ["CV", "cv"], ["Zone", "France · Luxembourg · Belgique · Allemagne · Suisse · Canada"]],
-      "cvText": "Télécharger (PDF)"
+      "label": "CV consultant et contact",
+      "h2": "Vous avez <em>un produit à développer</em>, un capteur à concevoir ou un dossier de conformité à monter ?",
+      "goUrl": "/contact/",
+      "dl": [["CV", "cv"], ["Email", "email"], ["Téléphone", "tel"], ["LinkedIn", "linkedin"], ["Basé à", "base"], ["Missions", "zone"]],
+      "zone": "À distance, hybrides ou sur site, avec déplacements ponctuels : "
     }
   },
   "en": {
-    "title": "Nazareth MIDZRATO — Mechanical engineer, industrial product development",
-    "description": "Mechanical engineer with 10 years in industry: product development, industrialisation, quality and ATEX/IECEx compliance, metrology. Independent engineering consultant — MIDZ Engineering.",
-    "kicker": "Mechanical engineer · independent consultant",
-    "h1": "Nazareth MIDZRATO",
-    "role": "Industrial Product & Engineering Manager",
-    "roleFr": "Mechanical Engineering · Product Development · Industrialisation · Technical Leadership · Compliance",
-    "lead": "I spent ten years in industry, more than six of them at LOREME, an instrumentation manufacturer in Metz, France, where I ran the sensor design office and the test laboratory. Since May 2026 I have been offering design, industrialisation, quality and metrology services under the MIDZ Engineering name.",
-    "ctas": [
-      { "label": "See my case studies", "url": "/en/case-studies/", "primary": true },
-      { "label": "Download my resume", "url": "/docs/resume-nazareth-midzrato.pdf" },
-      { "label": "Contact me", "url": "/en/contact/" }
-    ],
+    "title": "Nazareth MIDZRATO — Industrial Engineering, Mechanical Design & Project Management Consultant",
+    "description": "Independent industrial engineering consultant: SolidWorks and Fusion 360 mechanical design, temperature sensors, metrology, industrialisation, ATEX/IECEx files. Based in France, on site or remote.",
+    "kicker": "Mechanical engineer · independent consultant · Metz and Épinal, France",
+    "role": "Industrial Engineering, Mechanical Design & Project Management Consultant",
+    "roleFr": "Temperature Sensors, Instrumentation & Metrology Specialist",
+    "lead": "I help manufacturers design, industrialise and document their products: mechanical parts and assemblies in SolidWorks and Fusion 360, temperature sensors, compliance files. For six and a half years I ran the sensor design office and the test laboratory at LOREME, in Metz, France.",
     "photoAlt": "Portrait of Nazareth MIDZRATO",
-    "cart": [
-      ["Based in", "Hagondange, France"], ["Field", "Mechanical engineering"],
-      ["Missions", "On site · remote"], ["Languages", "French · English"]
-    ],
-    "figuresLabel": "Key figures",
+    "cvLabel": "Download my consultant CV",
+    "figuresLabel": "Industrial results",
     "figures": [
-      ["10 yrs", "of industrial experience, 2013 → 2026"],
+      ["7 yrs", "of industrial experience since graduating (2018 – 2026)"],
       ["50+", "sensors and variants developed (LOREME)"],
       ["150+", "product references managed (LOREME)"],
+      ["80+", "datasheets and product files (LOREME)"],
       [">10%", "lower manufacturing costs on one sensor family"],
-      ["80+", "datasheets and product files"],
       ["25", "operators I supported as technical lead"]
     ],
+    "skills": { "label": "Areas of expertise", "h2": "What I can <em>take on</em>", "note": "Each area links to the MIDZ Engineering service through which the work can be ordered.", "more": "See details and evidence", "moreUrl": "/en/expertise/" },
     "cycle": {
       "label": "Scope",
-      "h2": "What I have handled, <em>stage by stage</em>",
+      "h2": "From requirement to documentation, <em>stage by stage</em>",
       "note": "Stages with a solid dot are covered by a case study.",
-      "dim": "full life cycle of an industrial product",
       "steps": [
         ["Requirement", "Custom versions for industrial customers", false],
         ["Design", "HEAVYMAT overhead cranes, HAYS assignments", true],
@@ -138,30 +137,45 @@
       ]
     },
     "cases": {
-      "label": "Case studies",
-      "h2": "Selected <em>projects</em>",
+      "label": "Professional work",
+      "h2": "Six and a half years <em>at LOREME</em>",
       "all": "See all case studies",
       "allUrl": "/en/case-studies/",
       "read": "Read the case study",
+      "items": [
+        { "ref": "Sensors", "h3": "Temperature sensor range", "p": "Thermocouples and Pt100 probes, custom versions.", "res": "50+ sensors · 150+ refs", "url": "/en/case-studies/temperature-sensor-range/" },
+        { "ref": "Industrialisation", "h3": "Manufacturing cost reduction", "p": "Methods, cost prices, purchasing and design reviewed.", "res": ">10% on one family", "url": "/en/case-studies/manufacturing-cost-reduction/" },
+        { "ref": "Compliance", "h3": "ATEX, IECEx and CE compliance", "p": "Regulatory files and audits.", "res": "ISO 9001 · ATEX · IECEx", "url": "/en/case-studies/atex-iecex-compliance/" },
+        { "ref": "Laboratory", "h3": "Test laboratory and ISO/IEC 17025", "p": "Ran the laboratory and led the internal preparation for accreditation.", "res": "ISO/IEC 17025 preparation", "url": "/en/case-studies/test-laboratory-iso-17025/" }
+      ]
+    },
+    "cad": {
+      "label": "Mechanical design and CAD",
+      "h2": "3D models, drawings <em>and simulations</em>",
+      "all": "View the gallery", "allUrl": "/en/case-studies/gallery/",
       "feat": {
-        "tag": "Final-year project · HEAVYMAT, 2017",
-        "call": "FIG. 01 — General arrangement · HEAVYMAT 2017",
+        "tag": "Final-year project in industry · HEAVYMAT, 2017",
         "img": "projects/01-industrial-workshop-overhead-cranes/images/assembly-drawing.jpg",
         "alt": "General arrangement drawing of the overhead cranes of an industrial workshop",
         "h3": "Design of the overhead cranes for an industrial workshop",
         "p": "Workshop layout, double-girder crane, single-girder crane, hoist and hook: complete design, from calculations to drawings and simulation.",
-        "dl": [["Role", "Complete design"], ["Tools", "SOLIDWORKS, Fusion 360"], ["Type", "Final-year project"]],
+        "dl": [["Role", "Complete design"], ["Software", "SolidWorks, Fusion 360"], ["Deliverables", "3D models, general arrangement drawing, simulation"]],
         "url": "/en/case-studies/workshop-overhead-cranes/"
-      },
-      "items": [
-        { "ref": "LOREME", "ph": "LOREME image to come", "h3": "Temperature sensor range", "p": "Thermocouples and Pt100 probes, custom versions.", "res": "50+ sensors · 150+ refs", "url": "/en/case-studies/temperature-sensor-range/" },
-        { "ref": "LOREME", "ph": "Diagram of the cost-reduction levers", "h3": "Manufacturing cost reduction", "p": "Methods, cost prices, purchasing and design reviewed.", "res": ">10% on one family", "url": "/en/case-studies/manufacturing-cost-reduction/" },
-        { "ref": "LOREME", "ph": "Diagram of the ATEX / IECEx / CE process", "h3": "ATEX, IECEx and CE compliance", "p": "Regulatory files and audits.", "res": "ISO 9001 · ATEX · IECEx", "url": "/en/case-studies/atex-iecex-compliance/" }
+      }
+    },
+    "tools": {
+      "label": "Software and methods",
+      "h2": "The tools <em>I work with</em>",
+      "soft": [["SolidWorks", "Parts, assemblies, drawings and simulations"], ["Autodesk Fusion 360", "3D modelling, renders and animations"], ["3DEXPERIENCE", "2D/3D design"]],
+      "lists": [
+        ["Deliverables", ["3D models and STEP files", "Dimensioned manufacturing drawings", "Bills of materials", "Technical manufacturing files", "Product datasheets"]],
+        ["Methods", ["DFM / DFA and design to cost", "FMEA", "Lean and one-piece flow", "Routings and cost prices", "Predictive and agile project management"]],
+        ["Standards", ["ATEX and IECEx", "CE marking", "ISO 9001", "ISO/IEC 17025"]]
       ]
     },
     "career": {
       "label": "Career",
-      "h2": "Experience <em>and education</em>",
+      "h2": "Experience",
       "jobsHead": ["Period", "Position", "Company"],
       "jobs": [
         ["2026 →", "Independent engineering consultant", "MIDZ Engineering"],
@@ -170,23 +184,25 @@
         ["2018", "Production Line Manager", "GRUAU Lorraine"],
         ["2017", "Methods & Quality Engineer (final-year project)", "HEAVYMAT"]
       ],
+      "eduLabel": "Degrees and qualifications", "eduH2": "Education",
       "eduHead": ["Status", "Education / certification"],
       "edu": [
         ["Degree 2018", "MSc Mechanical Engineering", "ENIM, France"],
         ["Degree 2015", "Bachelor in Mechanical Engineering", "ENSI Lomé"],
         ["Attended", "Master 2 Project Management", "IAE Metz"],
-        ["Exam", "ISO/IEC 17025", "Lead Auditor, Lead Implementer, Internal Auditor"],
-        ["RS", "Public speaking", "France Compétences certification"]
+        ["Training with exam", "ISO/IEC 17025", "Lead Auditor, Lead Implementer, Internal Auditor"],
+        ["Certification", "Public speaking", "France Compétences, Répertoire spécifique"]
       ],
       "more": "Full career", "moreUrl": "/en/career/",
       "more2": "Education and certifications", "more2Url": "/en/education/"
     },
+    "biz": { "label": "Business", "h2": "Order a service <em>through MIDZ Engineering</em>", "side": "Secondary activity", "moreUrl": "/en/ventures/", "more": "My business activities" },
     "contact": {
-      "label": "Contact",
-      "h2": "Do you have <em>a product to develop</em>, a line to improve or a compliance file to prepare?",
-      "go": "Send a message", "goUrl": "/en/contact/",
-      "dl": [["Email", "email"], ["LinkedIn", "linkedin"], ["Design office", "midz"], ["Resume", "cv"], ["Area", "France · Luxembourg · Belgium · Germany · Switzerland · Canada"]],
-      "cvText": "Download (PDF)"
+      "label": "Consultant CV and contact",
+      "h2": "Do you have <em>a product to develop</em>, a sensor to design or a compliance file to prepare?",
+      "goUrl": "/en/contact/",
+      "dl": [["CV", "cv"], ["Email", "email"], ["Phone", "tel"], ["LinkedIn", "linkedin"], ["Based in", "base"], ["Assignments", "zone"]],
+      "zone": "Remote, hybrid or on site, with occasional travel: "
     }
   }
 }

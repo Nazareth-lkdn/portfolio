@@ -1,0 +1,1 @@
+<ul class="offers" aria-label="{{ 'Offres MIDZ Engineering' if lang == 'fr' else 'MIDZ Engineering services' }}">{% for k in offers.order %}<li><a href="{{ offers[k][lang].url }}" rel="noopener noreferrer"><b>{{ offers[k].name }}</b><span>{{ offers[k][lang].t }}</span></a></li>{% endfor %}</ul>

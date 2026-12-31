@@ -1,0 +1,44 @@
+{
+  "ui": {
+    "fr": { "dl": "Télécharger ce CV (PDF)", "other": "Autre version", "lang": "English version", "profile": "Profil", "results": "Résultats", "skills": "Compétences techniques", "exp": "Expérience professionnelle", "deg": "Diplômes obtenus", "cert": "Certification obtenue", "exam": "Certificats de formation avec examen", "att": "Autres formations suivies", "lang2": "Langues", "avail": "Disponibilité et modalités",
+      "availT": ["Disponible pour des missions indépendantes, à distance, hybrides ou sur site, avec déplacements internationaux ponctuels.", "Zones : France (notamment Grand Est), Luxembourg, Belgique, Suisse, Canada.", "Prestation ponctuelle à l'heure, projet au forfait ou renfort technique récurrent.", "Contrat et facturation via MIDZ ENTREPRISES (SASU)."],
+      "attT": ["Master 2 Management de projet, IAE Metz School of Management (formation suivie)", "Gestion de projet prédictive et agile, 35 heures, MaCertif, 2024 (attestation)", "Six Sigma ceinture verte et fondements du Lean Six Sigma, LinkedIn Learning, 2022 (attestations de suivi)"] },
+    "en": { "dl": "Download this CV (PDF)", "other": "Other version", "lang": "Version française", "profile": "Profile", "results": "Key results", "skills": "Technical skills", "exp": "Professional experience", "deg": "Degrees", "cert": "Certification", "exam": "Training certificates with exam", "att": "Other training attended", "lang2": "Languages", "avail": "Availability and terms",
+      "availT": ["Available for independent assignments, remote, hybrid or on site, with occasional international travel.", "Areas: France (especially the north-east), Luxembourg, Belgium, Switzerland, Canada.", "Hourly support, fixed-price project or recurring engineering support.", "Contract and invoicing through MIDZ ENTREPRISES (SASU, France)."],
+      "attT": ["Master 2 in Project Management, IAE Metz School of Management (attended)", "Predictive and agile project management, 35 hours, MaCertif, 2024 (training certificate)", "Six Sigma Green Belt and Lean Six Sigma Foundations, LinkedIn Learning, 2022 (course completion)"] }
+  },
+  "general": {
+    "midz": [0, 2, 3, 1], "loreme": [0, 4, 2, 3, 1, 5, 6],
+    "fr": {
+      "title": "Consultant en ingénierie industrielle, conception mécanique et management de projets",
+      "sub": "Capteurs de température, instrumentation et métrologie",
+      "profile": "Ingénieur mécanique (MSc, ENIM), sept ans d'expérience industrielle après le diplôme, dont six ans et demi comme responsable du bureau d'études capteurs et du laboratoire de LOREME. J'interviens sur la conception mécanique, l'industrialisation, la coordination de projets techniques et la préparation des dossiers de conformité.",
+      "results": ["Plus de 50 capteurs et variantes développés, gamme de plus de 150 références gérée", "Plus de 10 % de coûts de fabrication en moins sur une famille de capteurs", "Plus de 80 fiches techniques et dossiers produits rédigés", "Référent technique de 25 opérateurs, management direct jusqu'à 8 personnes"],
+      "skills": [["CAO", "SolidWorks, Autodesk Fusion 360, 3DEXPERIENCE"], ["Conception mécanique", "modélisation 3D, pièces et assemblages, plans de fabrication 2D, cotation fonctionnelle, nomenclatures, fichiers STEP, dossiers de fabrication"], ["Industrialisation", "DFM/DFA, AMDEC, gammes de fabrication, prix de revient, Lean, coordination des fournisseurs, support à la production"], ["Management de projets", "pilotage de bureau d'études, coordination des équipes techniques, suivi des coûts, délais, risques et livrables"], ["Conformité", "ATEX, IECEx, marquage CE, ISO 9001, ISO/IEC 17025, dossiers techniques"], ["Instrumentation", "thermocouples, sondes Pt100, capteurs sur mesure"]]
+    },
+    "en": {
+      "title": "Industrial Engineering, Mechanical Design & Project Management Consultant",
+      "sub": "Temperature sensors, instrumentation and metrology",
+      "profile": "Mechanical engineer (MSc, ENIM, France) with seven years of industrial experience since graduating, including six and a half years as head of the sensor design office and laboratory at LOREME. I work on mechanical design, industrialisation, coordination of technical projects and preparation of compliance files.",
+      "results": ["50+ sensors and variants developed, range of 150+ references managed", "Manufacturing costs cut by more than 10% on one sensor family", "80+ datasheets and product files written", "Technical lead for 25 operators, direct management of up to 8 people"],
+      "skills": [["CAD", "SolidWorks, Autodesk Fusion 360, 3DEXPERIENCE"], ["Mechanical design", "3D modelling, parts and assemblies, 2D manufacturing drawings, functional dimensioning, bills of materials, STEP files, manufacturing files"], ["Industrialisation", "DFM/DFA, FMEA, routings, cost prices, Lean, supplier coordination, production support"], ["Project management", "design office management, coordination of technical teams, cost, lead time, risk and deliverable tracking"], ["Compliance", "ATEX, IECEx, CE marking, ISO 9001, ISO/IEC 17025, technical files"], ["Instrumentation", "thermocouples, Pt100 probes, custom sensors"]]
+    }
+  },
+  "sensors": {
+    "midz": [4, 0, 1, 3], "loreme": [0, 6, 1, 5, 4, 2, 3],
+    "fr": {
+      "title": "Consultant spécialisé en capteurs de température, instrumentation et métrologie",
+      "sub": "Conception de capteurs, étalonnage, laboratoire et ISO/IEC 17025",
+      "profile": "Ingénieur mécanique (MSc, ENIM), j'ai dirigé pendant six ans et demi le bureau d'études capteurs et le laboratoire d'essais de LOREME, fabricant d'instrumentation à Metz. J'accompagne les fabricants de capteurs, les industriels et les laboratoires, de la conception d'un thermocouple ou d'une sonde Pt100 jusqu'aux méthodes d'étalonnage et au dossier de conformité.",
+      "results": ["Plus de 50 capteurs de température et variantes développés (thermocouples, Pt100)", "Gamme de plus de 150 références gérée, plus de 80 fiches techniques et dossiers produits rédigés", "Laboratoire d'essais dirigé, préparation interne à l'accréditation ISO/IEC 17025 engagée", "Plus de 10 % de coûts de fabrication en moins sur une famille de capteurs"],
+      "skills": [["Capteurs", "thermocouples, sondes Pt100, capteurs sur mesure, sélection des matériaux, intégration mécanique"], ["Métrologie", "étalonnage en température, incertitudes de mesure, traçabilité métrologique, méthodes et procédures d'étalonnage"], ["Laboratoire", "gestion de laboratoire, système qualité, ISO/IEC 17025, audits internes"], ["CAO", "SolidWorks, Autodesk Fusion 360, 3DEXPERIENCE, plans de fabrication, nomenclatures, fichiers STEP"], ["Fabrication", "procédés de fabrication de capteurs, prix de revient, support à la production, coordination des fournisseurs"], ["Conformité", "ATEX, IECEx, marquage CE, ISO 9001, dossiers techniques"]]
+    },
+    "en": {
+      "title": "Temperature Sensors, Instrumentation & Metrology Consultant",
+      "sub": "Sensor design, calibration, laboratory and ISO/IEC 17025",
+      "profile": "Mechanical engineer (MSc, ENIM, France). For six and a half years I ran the sensor design office and the test laboratory at LOREME, an instrumentation manufacturer in Metz. I support sensor manufacturers, industrial companies and laboratories, from the design of a thermocouple or Pt100 probe to calibration methods and the compliance file.",
+      "results": ["50+ temperature sensors and variants developed (thermocouples, Pt100)", "Range of 150+ references managed, 80+ datasheets and product files written", "Ran the test laboratory and launched the internal preparation for ISO/IEC 17025 accreditation", "Manufacturing costs cut by more than 10% on one sensor family"],
+      "skills": [["Sensors", "thermocouples, Pt100 probes, custom sensors, material selection, mechanical integration"], ["Metrology", "temperature calibration, measurement uncertainty, metrological traceability, calibration methods and procedures"], ["Laboratory", "laboratory management, quality system, ISO/IEC 17025, internal audits"], ["CAD", "SolidWorks, Autodesk Fusion 360, 3DEXPERIENCE, manufacturing drawings, bills of materials, STEP files"], ["Manufacturing", "sensor manufacturing processes, cost prices, production support, supplier coordination"], ["Compliance", "ATEX, IECEx, CE marking, ISO 9001, technical files"]]
+    }
+  }
+}

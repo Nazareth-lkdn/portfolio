@@ -16,13 +16,6 @@ layout: layouts/page.njk
     <h2><a href="{{ base }}{{ c.slug[L] }}/">{{ c[L].title }}</a></h2><p>{{ c[L].summary }}</p>{% if c.images.length %}<p class="res">{{ c[L].res }}</p>{% endif %}</div>
   </article>
  {%- endfor %}
- {%- for a in cases.academic %}
-  <article data-tags="{{ a.tags }}">
-   <div class="m">{% image a.images[0], a[L], "(max-width: 1000px) 100vw, 420px" %}</div>
-   <div class="t"><span class="ref">ENSI / ENIM · <span class="kind aca">{{ lb.kinds.aca }}</span></span>
-    <h2><a href="{{ galleryUrl }}#{{ a.id }}">{{ a[L] }}</a></h2><p>{{ 'Modélisation et rendus 3D sous SOLIDWORKS et Fusion 360.' if L == 'fr' else '3D modelling and renders in SOLIDWORKS and Fusion 360.' }}</p><p class="res">{{ a.images.length }} {{ 'vues' if L == 'fr' else 'views' }}</p></div>
-  </article>
- {%- endfor %}
  </div>
  <div class="vids" id="videos">
   <h2>{{ 'Vidéos des ponts roulants' if L == 'fr' else 'Overhead crane videos' }}</h2>
@@ -31,6 +24,19 @@ layout: layouts/page.njk
   {%- for c in cases.items %}{% for im in c.images %}{% if im[0].endsWith(".mp4") %}{% set cap = im[1] if L == "fr" else im[2] %}
    <figure><video controls playsinline preload="metadata" src="/{{ im[0] }}#t=2" aria-label="{{ cap }}"></video><figcaption>{{ cap }}</figcaption></figure>
   {%- endif %}{% endfor %}{% endfor %}
+  </div>
+ </div>
+ <div class="aca">
+  <h2>{{ 'Projets académiques' if L == 'fr' else 'Academic projects' }}</h2>
+  <p>{{ "Travaux d'école (ENSI et ENIM), conservés comme exemples de modélisation 3D." if L == 'fr' else 'School work (ENSI and ENIM), kept as examples of 3D modelling.' }}</p>
+  <div class="grid3 g4">
+ {%- for a in cases.academic %}
+  <article data-tags="{{ a.tags }}">
+   <div class="m">{% image a.images[0], a[L], "(max-width: 1000px) 100vw, 420px" %}</div>
+   <div class="t"><span class="ref">ENSI / ENIM</span>
+    <h3><a href="{{ galleryUrl }}#{{ a.id }}">{{ a[L] }}</a></h3><p>{{ 'Modélisation et rendus 3D sous SolidWorks et Fusion 360.' if L == 'fr' else '3D modelling and renders in SolidWorks and Fusion 360.' }}</p><p class="res">{{ a.images.length }} {{ 'vues' if L == 'fr' else 'views' }}</p></div>
+  </article>
+ {%- endfor %}
   </div>
  </div>
  <p class="more mt24"><a class="ref" href="{{ galleryUrl }}">{{ 'Galerie technique complète' if L == 'fr' else 'Full technical gallery' }}</a></p>

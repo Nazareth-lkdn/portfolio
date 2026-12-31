@@ -8,6 +8,12 @@
   "showTodo": false,
   "phone": "+33 6 44 92 51 28",
   "phoneHref": "+33644925128",
+  "zone": { "fr": "France, Luxembourg, Belgique, Suisse, Canada", "en": "France, Luxembourg, Belgium, Switzerland, Canada" },
+  "base": { "fr": "Metz et Épinal (Grand Est)", "en": "Metz and Épinal, north-eastern France" },
+  "cvs": {
+    "fr": [{ "id": "general", "label": "Ingénierie et projets", "pdf": "/docs/cv-nazareth-midzrato.pdf", "url": "/cv/" }, { "id": "sensors", "label": "Capteurs et métrologie", "pdf": "/docs/cv-nazareth-midzrato-capteurs-metrologie.pdf", "url": "/cv/capteurs-metrologie/" }],
+    "en": [{ "id": "general", "label": "Engineering and projects", "pdf": "/docs/resume-nazareth-midzrato.pdf", "url": "/en/resume/" }, { "id": "sensors", "label": "Sensors and metrology", "pdf": "/docs/resume-nazareth-midzrato-sensors-metrology.pdf", "url": "/en/resume/sensors-metrology/" }]
+  },
   "cv": { "fr": "/docs/cv-nazareth-midzrato.pdf", "en": "/docs/resume-nazareth-midzrato.pdf" },
   "nav": {
     "fr": [
@@ -15,7 +21,7 @@
       { "key": "expertises", "label": "Expertises", "url": "/expertises/" },
       { "key": "parcours", "label": "Parcours", "url": "/parcours/" },
       { "key": "formation", "label": "Formation", "url": "/formation/" },
-      { "key": "entrepreneuriat", "label": "Entrepreneuriat", "url": "/entrepreneuriat/" },
+      { "key": "entrepreneuriat", "label": "Activités", "url": "/entrepreneuriat/" },
       { "key": "a-propos", "label": "À propos", "url": "/a-propos/" }
     ],
     "en": [
@@ -23,7 +29,7 @@
       { "key": "expertises", "label": "Expertise", "url": "/en/expertise/" },
       { "key": "parcours", "label": "Career", "url": "/en/career/" },
       { "key": "formation", "label": "Education", "url": "/en/education/" },
-      { "key": "entrepreneuriat", "label": "Ventures", "url": "/en/ventures/" },
+      { "key": "entrepreneuriat", "label": "Business", "url": "/en/ventures/" },
       { "key": "a-propos", "label": "About", "url": "/en/about/" }
     ]
   },
@@ -43,7 +49,7 @@
       "legalUrl": "/mentions-legales/",
       "engagement": "Engagement et transmission",
       "engagementUrl": "/engagement/",
-      "sheet": "Feuille"
+      "hire": "Confier une mission"
     },
     "en": {
       "skip": "Skip to content",
@@ -60,7 +66,7 @@
       "legalUrl": "/en/legal/",
       "engagement": "Community and teaching",
       "engagementUrl": "/en/community/",
-      "sheet": "Sheet"
+      "hire": "Assign a project"
     }
   }
 }

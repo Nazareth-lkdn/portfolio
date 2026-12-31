@@ -5,9 +5,9 @@ key: contact
 section: contact
 permalink: /contact/
 title: "Contact — Nazareth MIDZRATO"
-description: "Contacter Nazareth MIDZRATO, ingénieur mécanique et consultant indépendant : développement produit, industrialisation, conformité ATEX/IECEx, métrologie."
+description: "Contacter Nazareth MIDZRATO, consultant en ingénierie industrielle : confier une mission, demander un devis ou réserver un échange technique."
 label: "Contact"
-heading: "Contact"
+heading: "Discutons de votre projet"
 intro: "Décrivez votre besoin en quelques lignes : le produit, les délais, les normes visées. Je vous réponds personnellement."
 ---
 <section class="blk split">
@@ -36,12 +36,17 @@ intro: "Décrivez votre besoin en quelques lignes : le produit, les délais, les
  </form>
  <aside>
   <dl class="spec">
+   <dt>Téléphone</dt><dd><a href="tel:{{ site.phoneHref }}">{{ site.phone }}</a></dd>
    <dt>Email</dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd>
    <dt>LinkedIn</dt><dd><a href="{{ site.linkedin }}" rel="noopener noreferrer">Nazareth MIDZRATO</a></dd>
-   <dt>CV</dt><dd><a href="{{ site.cv.fr }}">Français (PDF)</a> · <a href="{{ site.cv.en }}" hreflang="en">English (PDF)</a></dd>
-   <dt>Basé à</dt><dd>Hagondange, Moselle (57)</dd>
-   <dt>Zone</dt><dd>France, Luxembourg, Belgique, Allemagne, Suisse, Canada — sur site ou à distance</dd>
-   <dt>Activité</dt><dd><a href="https://www.midzengineering.com/" rel="noopener noreferrer">MIDZ Engineering</a> · <a href="https://midz.fr/" rel="noopener noreferrer">MIDZ Sensors</a></dd>
+   <dt>CV</dt><dd>{% for c in site.cvs[lang] %}<a href="{{ c.pdf }}">{{ c.label }} (PDF)</a>{% if not loop.last %}<br>{% endif %}{% endfor %}</dd>
+   <dt>Basé à</dt><dd>{{ site.base[lang] }}</dd>
+   <dt>Zone</dt><dd>À distance, hybride ou sur site : {{ site.zone.fr }}</dd>
+   <dt>Activité</dt><dd><a href="{{ offers.links[lang].home }}" rel="noopener noreferrer">MIDZ Engineering</a>{% if activities | isOn("midz-sensors") %} · <a href="https://midz.fr/" rel="noopener noreferrer">MIDZ Sensors</a>{% endif %}</dd>
   </dl>
  </aside>
+</section>
+<section class="blk">
+ {% include "partials/modes.njk" %}
+ {% include "partials/biz-ctas.njk" %}
 </section>

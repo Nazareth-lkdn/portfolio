@@ -5,7 +5,7 @@ key: a-propos
 section: a-propos
 permalink: /a-propos/
 title: "À propos — Nazareth MIDZRATO"
-description: "Nazareth MIDZRATO, ingénieur mécanique (MSc ENIM) : 10 ans en industrie, ancien responsable du bureau d'études capteurs et du laboratoire de LOREME, consultant indépendant depuis 2026."
+description: "Nazareth MIDZRATO, consultant en ingénierie industrielle, conception mécanique et management de projets, ancien responsable du bureau d'études capteurs et du laboratoire de LOREME."
 label: "À propos"
 heading: "À propos"
 crumb: [["À propos", "/a-propos/"]]
@@ -13,9 +13,9 @@ schema: { "@context": "https://schema.org", "@type": "ProfilePage", "mainEntity"
 ---
 <section class="blk split">
  <div class="prose">
-  <p>Ingénieur mécanique (MSc, ENIM), j'ai dix ans d'expérience industrielle en conception, méthodes et production. Je m'occupe de produits de bout en bout : besoin client, conception, industrialisation, qualité et certification, en coordonnant les services concernés.</p>
+  <p>Ingénieur mécanique (MSc, ENIM), je travaille depuis 2018 en conception, méthodes et production. Je m'occupe de produits de bout en bout : besoin client, conception, industrialisation, qualité et certification, en coordonnant les services concernés.</p>
   <p>Chez LOREME SAS, fabricant d'instrumentation industrielle à Metz, j'ai été responsable du bureau d'études capteurs et du laboratoire d'essais d'octobre 2019 à avril 2026 : plus de 50 nouveaux capteurs et variantes, une gamme de 150+ références, et la préparation interne à l'accréditation ISO/IEC 17025.</p>
-  <p>Depuis mai 2026, j'accompagne les industriels comme ingénieur consultant indépendant, avec MIDZ Engineering (bureau d'études externalisé et métrologie) et MIDZ Sensors (capteurs industriels).</p>
+  <p>Depuis mai 2026, j'accompagne les industriels comme ingénieur consultant indépendant, avec MIDZ Engineering (bureau d'études externalisé){% if activities | isOn("midz-sensors") %} et MIDZ Sensors (capteurs industriels){% endif %}. Mes missions portent sur la conception mécanique, les capteurs de température, la métrologie, l'industrialisation et le management de projets.</p>
   <p>En parallèle, j'enseigne les mathématiques depuis seize ans. Cette pratique de la transmission se retrouve dans ma façon de former les équipes au poste : <a href="/engagement/">engagement et transmission</a>.</p>
   <p class="result quote">« Un bon produit, c'est un besoin client bien compris, fabriqué de façon fiable et certifié sans surprise. »</p>
  </div>
@@ -23,9 +23,9 @@ schema: { "@context": "https://schema.org", "@type": "ProfilePage", "mainEntity"
   <div class="draw portrait framed">{% image "assets/img/photo-nazareth-midzrato.jpg", "Portrait de Nazareth MIDZRATO", "(max-width: 1000px) 100vw, 420px" %}</div>
   <dl class="spec">
    <dt>Langues</dt><dd>Français C2 · anglais C1 · russe, notions</dd>
-   <dt>Basé à</dt><dd>Hagondange, Moselle (57)</dd>
-   <dt>Mobilité</dt><dd>Missions sur site et à distance — France, Luxembourg, Belgique, Allemagne, Suisse, Canada · permis B</dd>
-   <dt>Logiciels</dt><dd>SOLIDWORKS, Fusion 360, 3DEXPERIENCE</dd>
+   <dt>Basé à</dt><dd>{{ site.base.fr }}</dd>
+   <dt>Mobilité</dt><dd>Missions à distance, hybrides ou sur site : {{ site.zone.fr }} · permis B</dd>
+   <dt>Logiciels</dt><dd>SolidWorks, Autodesk Fusion 360, 3DEXPERIENCE</dd>
    <dt>CV</dt><dd><a href="/cv/">En ligne</a> · <a href="{{ site.cv.fr }}">PDF</a></dd>
   </dl>
  </aside>
