@@ -24,6 +24,7 @@ Le site est généré dans `_site/`.
 | Carrousel, galerie de l'accueil, bandeau | `src/_data/slides.json` |
 | CV (deux versions, deux langues) | `src/_data/cv.json` |
 | Coordonnées, menus, zones | `src/_data/site.json` |
+| Clé du formulaire de contact (Web3Forms, clé publique) | `formKey` dans `src/_data/site.json` |
 | Pages | `src/fr/`, `src/en/` |
 | Gabarits et styles | `src/_includes/`, `src/assets/css/site.css` |
 

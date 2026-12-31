@@ -14,7 +14,7 @@
     });
   }
 
-  // ---------- Formulaire de contact (FormSubmit, sans serveur) ----------
+  // ---------- Formulaire de contact (Web3Forms, avec secours par messagerie) ----------
   var form = document.getElementById("form");
   if (form) {
     var status = form.querySelector(".form-status");
@@ -23,8 +23,25 @@
       status.className = "form-status " + (ok ? "ok" : "err");
       status.textContent = msg;
     };
+    var alt = form.querySelector(".form-alt");
+    // Secours : ouvre la messagerie du visiteur avec son message déjà rédigé
+    var fallback = function (b) {
+      var head = b.name + (b.company ? " — " + b.company : "") + "\n" + b.email + "\n\n";
+      var link = function (msg) {
+        return "mailto:" + form.dataset.mail + "?subject=" + encodeURIComponent(b.subject) + "&body=" + encodeURIComponent((head + msg).replace(/\r?\n/g, "\r\n"));
+      };
+      var chars = Array.from(b.message), url = link(b.message);
+      while (url.length > 1900 && chars.length) {
+        chars.length = Math.max(0, chars.length - 40);
+        url = link(chars.join("") + "\n" + form.dataset.msgCut);
+      }
+      alt.querySelector("a").href = url;
+      alt.hidden = false;
+      say(form.dataset.key ? form.dataset.msgErr : form.dataset.msgReady, !form.dataset.key);
+    };
     form.addEventListener("submit", function (e) {
       e.preventDefault();
+      alt.hidden = true;
       var fields = form.querySelectorAll("input[required], textarea[required]");
       for (var i = 0; i < fields.length; i++) {
         if (!fields[i].checkValidity()) {
@@ -35,25 +52,26 @@
       }
       var f = new FormData(form);
       if (f.get("_honey")) return;
+      var body = {};
+      f.forEach(function (v, k) { if (k.charAt(0) !== "_") body[k] = v; });
+      body.replyto = body.email;
+      body.subject = f.get("_prefix") + (body.subject ? " — " + body.subject : "");
+      if (!form.dataset.key) { fallback(body); return; }
       var sub = form.querySelector("button[type=submit]");
       sub.disabled = true;
       say(form.dataset.msgSending, true);
-      var body = {};
-      f.forEach(function (v, k) { if (k !== "_honey") body[k] = v; });
-      body._replyto = body.email;
-      if (body.subject) body._subject = body._subject + " — " + body.subject;
-      fetch(form.dataset.ajax, {
+      fetch(form.action, {
         method: "POST",
         headers: { "Content-Type": "application/json", "Accept": "application/json" },
         body: JSON.stringify(body)
       }).then(function (res) {
         return res.json().catch(function () { return {}; }).then(function (d) {
-          if (!res.ok || String(d.success) !== "true") throw new Error(d.message || res.status);
+          if (!res.ok || String(d.success) !== "true") throw new Error(res.status);
           form.reset();
           say(form.dataset.msgOk, true);
         });
       }).catch(function () {
-        say(form.dataset.msgErr, false);
+        fallback(body);
       }).then(function () { sub.disabled = false; });
     });
   }

@@ -714,3 +714,5 @@ main>.cvd{max-width:860px;padding:56px 24px 72px}
 .nw{white-space:nowrap}
 :root[data-theme=dark] .biz>img,:root[data-theme=dark] .ventures img{background:#fff;padding:8px 12px;border-radius:8px;max-height:72px}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .biz>img,:root:not([data-theme=light]) .ventures img{background:#fff;padding:8px 12px;border-radius:8px;max-height:72px}}
+.form-alt a{display:inline-block;color:var(--anth);font:600 15px var(--sans);border:1px solid currentColor;border-radius:999px;padding:11px 20px;text-decoration:none}
+.form-alt a:hover{text-decoration:underline}

@@ -12,15 +12,18 @@ intro: "Tell me about your needs in a few lines: the product, the timeline, the 
 ---
 <section class="blk split">
  <form class="form" id="form" novalidate action="{{ site.formAction }}" method="POST"
-   data-ajax="https://formsubmit.co/ajax/{{ site.email }}"
+   data-key="{{ site.formKey }}" data-mail="{{ site.email }}"
    data-msg-missing="Please fill in your name, email and message."
    data-msg-email="Invalid email address."
    data-msg-sending="Sending…"
    data-msg-ok="Thank you, your message has been sent."
-   data-msg-err="Sending failed. Please email me directly at {{ site.email }}.">
+   data-msg-err="Automatic sending did not work. Your message is still in the form: send it from your own email app, or write to {{ site.email }}."
+   data-msg-ready="Your message is ready. Open your email app to send it."
+   data-msg-cut="[Message cut: please copy the rest from the form]">
   <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-  <input type="hidden" name="_subject" value="Portfolio (EN) — new message">
-  <input type="hidden" name="_template" value="table">
+  <input type="hidden" name="_prefix" value="Portfolio (EN) — new message">
+  <input type="hidden" name="access_key" value="{{ site.formKey }}">
+  <input type="hidden" name="from_name" value="Portfolio nazareth.midz.fr">
   <div class="row2">
    <label><span>Name <span aria-hidden="true">*</span></span><input name="name" type="text" autocomplete="name" required></label>
    <label><span>Email <span aria-hidden="true">*</span></span><input name="email" type="email" autocomplete="email" required></label>
@@ -30,9 +33,10 @@ intro: "Tell me about your needs in a few lines: the product, the timeline, the 
    <label><span>Subject</span><input name="subject" type="text"></label>
   </div>
   <label><span>Message <span aria-hidden="true">*</span></span><textarea name="message" rows="7" required></textarea></label>
-  <p class="fine">* Required fields. Your message is sent by email through the FormSubmit service and is only used to reply to you. <a href="/en/legal/#data">Learn more</a>.</p>
+  <p class="fine">* Required fields. {% if site.formKey %}Your message is sent by email through the Web3Forms service and is only used to reply to you.{% else %}Your message opens in your own email app, ready to send. It is only used to reply to you.{% endif %} <a href="/en/legal/#data">Learn more</a>.</p>
   <button type="submit">Send message →</button>
   <p class="form-status" role="status" aria-live="polite" hidden></p>
+  <p class="form-alt" hidden><a href="mailto:{{ site.email }}">Open my email app with this message</a></p>
  </form>
  <aside>
   <dl class="spec">
